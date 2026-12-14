@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Technical Skills & Competencies of Shafiqul Islam — Software Developer specializing in PHP, Laravel, MySQL, RESTful APIs, and Modern Web Systems." />
+  <meta name="keywords" content="Shafiqul Islam Skills, Laravel Skills, PHP Developer, Backend Skills, MySQL, RESTful API, Database Design, Web Developer Dhaka" />
+  <meta name="author" content="Shafiqul Islam" />
+
+  <title>Technical Skills | Shafiqul Islam — Software Developer &amp; Laravel Specialist</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- AOS Animation CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    .skill-matrix-badge {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      transition: var(--ease);
+      box-shadow: var(--shadow-sm);
+    }
+    .skill-matrix-badge:hover {
+      background: var(--card-bg-2);
+      border-color: var(--primary);
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+    .skill-matrix-icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    .spec-box {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 28px;
+      height: 100%;
+      transition: var(--ease);
+    }
+    .spec-box:hover {
+      border-color: var(--card-border-hover);
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    .nav-pills-custom .nav-link {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--card-border);
+      color: var(--text-muted) !important;
+      border-radius: 50px;
+      padding: 10px 24px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin: 4px;
+      transition: var(--ease);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-pills-custom .nav-link.active,
+    .nav-pills-custom .nav-link:hover {
+      background: var(--grad-purple) !important;
+      color: #FFFFFF !important;
+      border-color: transparent;
+      box-shadow: 0 8px 20px -4px rgba(15, 82, 186, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== PAGE LOADER ========== -->
+  <div id="page-loader">
+    <div class="loader-logo">&lt;Shafiqul.dev /&gt;</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon"><i class="fas fa-code"></i></span>
+        <span>Shafiqul<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link active" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="hero-bg-blob blob1"></div>
+    <div class="hero-bg-blob blob2"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container">
+      <div class="page-hero-content" data-aos="fade-up">
+        <div class="page-hero-tag">
+          <i class="fas fa-microchip"></i> Technical Capabilities
+        </div>
+        <h1 class="page-hero-title">
+          My <span>Skills &amp; Technology Stack</span>
+        </h1>
+        <p class="page-hero-desc">
+          A verified breakdown of my engineering capabilities spanning backend architecture, database optimization, API ecosystems, and frontend technologies.
+        </p>
+
+        <div class="breadcrumb-wrap">
+          <ul class="breadcrumb-custom">
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></li>
+            <li class="active">Skills</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAIN SKILLS MATRIX ========== -->
+  <section class="section-skills section-padding">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-tag"><i class="fas fa-layer-group"></i> Core Competencies</span>
+        <h2 class="section-title">Engineered For Performance &amp; Scale</h2>
+        <div class="section-divider"></div>
+        <p class="section-sub">Detailed proficiency levels across the four foundational pillars of modern software engineering.</p>
+      </div>
+
+      <div class="row g-4 mt-3">
+        <!-- 1. Backend Development -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-category-card backend">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon ic-backend"><i class="fas fa-server"></i></div>
+              <div>
+                <h3 class="skill-cat-title">Backend Development</h3>
+                <div class="skill-cat-count">PHP, Laravel, Livewire &amp; Clean Architecture</div>
+              </div>
+            </div>
+
+            <p class="text-secondary small mb-4">
+              Building secure and highly maintainable server-side logic using PHP 8+ and modern Laravel standards with Spatie packages and custom service patterns.
+            </p>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fab fa-php text-indigo"></i> PHP (OOP, Traits, Design Patterns)</span>
+                <span class="skill-bar-pct">93%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-purple" data-width="93"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-fire text-red"></i> Laravel Framework (Eloquent, Events, Jobs)</span>
+                <span class="skill-bar-pct">90%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-purple" data-width="90"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-sitemap text-cyan"></i> MVC Architecture &amp; Clean Code</span>
+                <span class="skill-bar-pct">92%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-purple" data-width="92"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-bolt text-yellow"></i> Laravel Livewire (Reactive Components)</span>
+                <span class="skill-bar-pct">82%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-purple" data-width="82"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-box-archive text-pink"></i> Spatie Packages &amp; Roles Management</span>
+                <span class="skill-bar-pct">88%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-purple" data-width="88"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. API & Integrations -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-category-card tools">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon ic-tools"><i class="fas fa-plug"></i></div>
+              <div>
+                <h3 class="skill-cat-title">API &amp; System Integrations</h3>
+                <div class="skill-cat-count">RESTful APIs, Token Security &amp; Gateways</div>
+              </div>
+            </div>
+
+            <p class="text-secondary small mb-4">
+              Architecting high-throughput REST APIs, implementing stateless token security, and connecting mission-critical payment and logistic providers.
+            </p>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-network-wired text-cyan"></i> RESTful API Development</span>
+                <span class="skill-bar-pct">88%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-green" data-width="88"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-shield-halved text-green"></i> API Auth (Laravel Sanctum &amp; JWT)</span>
+                <span class="skill-bar-pct">87%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-green" data-width="87"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-credit-card text-pink"></i> Payment Gateway Integration</span>
+                <span class="skill-bar-pct">85%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-green" data-width="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-truck-fast text-orange"></i> Courier API Integration (SteadFast, Pathao)</span>
+                <span class="skill-bar-pct">84%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-green" data-width="84"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-arrows-split-up-and-left text-blue"></i> Third-Party API Integration &amp; Webhooks</span>
+                <span class="skill-bar-pct">86%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-green" data-width="86"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Database Engineering -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-category-card database">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon ic-database"><i class="fas fa-database"></i></div>
+              <div>
+                <h3 class="skill-cat-title">Database Engineering</h3>
+                <div class="skill-cat-count">MySQL, Schema Design &amp; Optimization</div>
+              </div>
+            </div>
+
+            <p class="text-secondary small mb-4">
+              Designing performant relational databases, ensuring referential integrity through normalization, and eliminating slow queries.
+            </p>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-database text-orange"></i> MySQL Relational Database</span>
+                <span class="skill-bar-pct">88%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-orange" data-width="88"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-diagram-project text-blue"></i> Database Design &amp; Schema Architecture</span>
+                <span class="skill-bar-pct">90%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-orange" data-width="90"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-tachograph-digital text-yellow"></i> Query Optimization &amp; Indexing</span>
+                <span class="skill-bar-pct">85%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-orange" data-width="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-filter text-teal"></i> Database Normalization (1NF, 2NF, 3NF)</span>
+                <span class="skill-bar-pct">89%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-orange" data-width="89"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-link text-indigo"></i> Eloquent Relationships &amp; Transactions</span>
+                <span class="skill-bar-pct">91%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-orange" data-width="91"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Frontend & Server -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill-category-card frontend">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon ic-frontend"><i class="fas fa-display"></i></div>
+              <div>
+                <h3 class="skill-cat-title">Frontend &amp; Server Deployment</h3>
+                <div class="skill-cat-count">UI Frameworks, Linux Servers &amp; Hosting</div>
+              </div>
+            </div>
+
+            <p class="text-secondary small mb-4">
+              Crafting responsive interfaces with Bootstrap and Tailwind while overseeing Apache web servers, SSL certifications, and cloud deployment.
+            </p>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fab fa-html5 text-orange"></i> HTML5 &amp; CSS3 (Semantic &amp; Modern)</span>
+                <span class="skill-bar-pct">95%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-blue" data-width="95"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fab fa-bootstrap text-purple"></i> Bootstrap 5 &amp; Tailwind CSS</span>
+                <span class="skill-bar-pct">92%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-blue" data-width="92"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fab fa-js text-yellow"></i> JavaScript (ES6+), jQuery &amp; AJAX</span>
+                <span class="skill-bar-pct">85%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-blue" data-width="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fab fa-vuejs text-green"></i> Alpine.js &amp; Vue.js (Basics)</span>
+                <span class="skill-bar-pct">75%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-blue" data-width="75"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-bar-label"><i class="fas fa-cloud-arrow-up text-cyan"></i> Apache, cPanel &amp; Basic VPS Deployment</span>
+                <span class="skill-bar-pct">84%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-progress sp-blue" data-width="84"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COMPLETE TECHNOLOGY DIRECTORY ========== -->
+  <section class="section-education section-padding">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-tag"><i class="fas fa-tags"></i> Full Stack Arsenal</span>
+        <h2 class="section-title">All Tools &amp; Technologies</h2>
+        <div class="section-divider"></div>
+        <p class="section-sub">Every technology explicitly extracted from my professional CV and applied across production systems.</p>
+      </div>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="skill-matrix-badge text-center">
+            <i class="fab fa-php text-indigo skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">PHP 8+</h5>
+            <span class="small text-muted">Core Language</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="150">
+          <div class="skill-matrix-badge text-center">
+            <i class="fas fa-fire text-red skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">Laravel</h5>
+            <span class="small text-muted">Web Framework</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="skill-matrix-badge text-center">
+            <i class="fas fa-bolt text-yellow skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">Livewire</h5>
+            <span class="small text-muted">Reactive UI</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="250">
+          <div class="skill-matrix-badge text-center">
+            <i class="fas fa-database text-orange skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">MySQL</h5>
+            <span class="small text-muted">RDBMS &amp; Queries</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="300">
+          <div class="skill-matrix-badge text-center">
+            <i class="fas fa-network-wired text-cyan skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">REST API</h5>
+            <span class="small text-muted">Microservices</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="350">
+          <div class="skill-matrix-badge text-center">
+            <i class="fas fa-shield-halved text-green skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">Sanctum / JWT</h5>
+            <span class="small text-muted">API Security</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400">
+          <div class="skill-matrix-badge text-center">
+            <i class="fab fa-bootstrap text-purple skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">Bootstrap 5</h5>
+            <span class="small text-muted">UI Framework</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="450">
+          <div class="skill-matrix-badge text-center">
+            <i class="fab fa-css3-alt text-teal skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">Tailwind CSS</h5>
+            <span class="small text-muted">Utility CSS</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="500">
+          <div class="skill-matrix-badge text-center">
+            <i class="fab fa-js text-yellow skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">JavaScript ES6</h5>
+            <span class="small text-muted">Client Scripting</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="550">
+          <div class="skill-matrix-badge text-center">
+            <i class="fas fa-arrows-rotate text-blue skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">AJAX / Axios</h5>
+            <span class="small text-muted">Asynchronous I/O</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="600">
+          <div class="skill-matrix-badge text-center">
+            <i class="fab fa-vuejs text-green skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">Vue.js / Alpine</h5>
+            <span class="small text-muted">Frontend Framework</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="650">
+          <div class="skill-matrix-badge text-center">
+            <i class="fas fa-server text-orange skill-matrix-icon"></i>
+            <h5 class="text-heading fw-bold mb-1">Apache &amp; cPanel</h5>
+            <span class="small text-muted">Hosting &amp; SSL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOFT SKILLS & METHODOLOGY ========== -->
+  <section class="section-about section-padding">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-tag"><i class="fas fa-brain"></i> Professional Attributes</span>
+        <h2 class="section-title">Soft Skills &amp; Engineering Disciplines</h2>
+        <div class="section-divider"></div>
+        <p class="section-sub">The work ethic, analytical thinking, and collaboration standards that make projects succeed.</p>
+      </div>
+
+      <div class="soft-skills-grid mt-4" data-aos="fade-up">
+        <!-- 1 -->
+        <div class="soft-skill-item">
+          <i class="fas fa-bug"></i>
+          <span>Expert Debugging</span>
+        </div>
+        <!-- 2 -->
+        <div class="soft-skill-item">
+          <i class="fas fa-people-group"></i>
+          <span>Team Collaboration</span>
+        </div>
+        <!-- 3 -->
+        <div class="soft-skill-item">
+          <i class="fas fa-brain"></i>
+          <span>Analytical Thinking</span>
+        </div>
+        <!-- 4 -->
+        <div class="soft-skill-item">
+          <i class="fas fa-clock"></i>
+          <span>Time Management</span>
+        </div>
+        <!-- 5 -->
+        <div class="soft-skill-item">
+          <i class="fas fa-database"></i>
+          <span>Database Design</span>
+        </div>
+        <!-- 6 -->
+        <div class="soft-skill-item">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Quick Learning Ability</span>
+        </div>
+        <!-- 7 -->
+        <div class="soft-skill-item">
+          <i class="fas fa-comments"></i>
+          <span>Communication Skills</span>
+        </div>
+        <!-- 8 -->
+        <div class="soft-skill-item">
+          <i class="fas fa-list-check"></i>
+          <span>Project Planning</span>
+        </div>
+      </div>
+
+      <!-- Continuous Learning Callout -->
+      <div class="mt-5 text-center" data-aos="fade-up">
+        <div class="p-4 p-md-5 rounded-4 card-3d" style="border-style: dashed;">
+          <h4 class="text-heading fw-bold mb-2"><i class="fas fa-rocket text-primary me-2"></i> Committed to Continuous Evolution</h4>
+          <p class="text-secondary max-w-700 mx-auto mb-4">
+            The web development ecosystem moves rapidly. I continually refine my backend development techniques, follow official Laravel releases, study DDD (Domain-Driven Design), and test cutting-edge packages to bring modern solutions to every team I join.
+          </p>
+          <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a href="projects.html" class="btn-cv-primary">
+              <i class="fas fa-laptop-code me-2"></i> View Skills Applied in Projects
+            </a>
+            <a href="resume.html" class="btn-contact-outline">
+              <i class="fas fa-file-invoice me-2"></i> Review Full Experience
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <div class="footer-logo-mark">
+                <i class="fas fa-code"></i>
+                <span>Shafiqul<span>.dev</span></span>
+              </div>
+              <p class="footer-desc">
+                BASIS-certified Full-Stack Web Developer with 1.5+ years of experience specializing in PHP, Laravel, RESTful APIs, and MySQL. Currently developing enterprise systems at Sarkar IT.
+              </p>
+              <div class="footer-social-row">
+                <a href="https://github.com/shafiq-2000" target="_blank" class="footer-social-link" title="GitHub" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="mailto:shafiq53471@gmail.com" class="footer-social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" class="footer-social-link" title="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://facebook.com" target="_blank" class="footer-social-link" title="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-col-title">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Me</a></li>
+              <li><a href="resume.html"><i class="fas fa-chevron-right"></i> Resume &amp; Exp</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Technical Skills</a></li>
+              <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Project Gallery</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Core Technologies</h6>
+            <ul class="footer-links">
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> PHP &amp; Laravel 12</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> RESTful API &amp; JWT/Sanctum</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> MySQL Optimization &amp; 3NF</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Vue.js &amp; Alpine.js</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Apache &amp; Server Deployment</a></li>
+              <li><a href="achievements.html"><i class="fas fa-chevron-right"></i> BASIS Certification</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Stay Connected</h6>
+            <p class="small text-muted mb-2">Subscribe to receive notifications when new development case studies and technical articles are published.</p>
+            <div class="footer-newsletter-form">
+              <input type="email" placeholder="Enter your email address..." aria-label="Email Address" />
+              <button type="button" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <p>&copy; <span id="currentYear"></span> Shafiqul Islam. All Rights Reserved.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+            <p>Designed with <i class="fas fa-heart text-danger"></i> &bull; Built with Pure HTML5, CSS3, &amp; JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JS Dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Master JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

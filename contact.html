@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Shafiqul Islam — Software Developer & Laravel Specialist based in Mohammadpur, Dhaka, Bangladesh." />
+  <meta name="keywords" content="Contact Shafiqul Islam, Hire Laravel Developer, PHP Developer Bangladesh, Dhaka Web Developer" />
+  <meta name="author" content="Shafiqul Islam" />
+
+  <title>Contact Me | Shafiqul Islam — Software Developer &amp; Laravel Specialist</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- AOS Animation CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    .contact-card-box {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 36px;
+      height: 100%;
+      transition: var(--ease);
+    }
+    .contact-card-box:hover {
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-md);
+    }
+    .faq-accordion .accordion-item {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+    .faq-accordion .accordion-button {
+      background: transparent;
+      color: var(--text-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 18px 22px;
+      box-shadow: none;
+    }
+    .faq-accordion .accordion-button:not(.collapsed) {
+      color: var(--primary);
+      background: rgba(203, 238, 243, 0.55);
+    }
+    .faq-accordion .accordion-button::after {
+      filter: none;
+    }
+    .faq-accordion .accordion-body {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      padding: 18px 22px;
+      border-top: 1px solid var(--card-border);
+      background: rgba(255, 255, 255, 0.8);
+    }
+    .map-frame-box {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--card-border);
+      height: 300px;
+      background: linear-gradient(145deg, #FFFFFF 0%, #CBEEF3 55%, #BDE0FE 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== PAGE LOADER ========== -->
+  <div id="page-loader">
+    <div class="loader-logo">&lt;Shafiqul.dev /&gt;</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon"><i class="fas fa-code"></i></span>
+        <span>Shafiqul<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="hero-bg-blob blob1"></div>
+    <div class="hero-bg-blob blob2"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container">
+      <div class="page-hero-content" data-aos="fade-up">
+        <div class="page-hero-tag">
+          <i class="fas fa-envelope-circle-check"></i> Communication Channels
+        </div>
+        <h1 class="page-hero-title">
+          Get In <span>Touch</span>
+        </h1>
+        <p class="page-hero-desc">
+          Looking for a skilled backend software developer, have an enterprise project in mind, or want to discuss technical collaboration? I'd love to hear from you.
+        </p>
+
+        <div class="breadcrumb-wrap">
+          <ul class="breadcrumb-custom">
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></li>
+            <li class="active">Contact</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section-contact section-padding">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Contact Information (Left 5 cols) -->
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="contact-info-panel">
+            <h3 class="contact-info-heading">Contact Details</h3>
+            <p class="text-secondary small mb-4">
+              Feel free to reach out via email, direct phone call, or connect with me on professional networks.
+            </p>
+
+            <!-- Email -->
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email Address</span>
+                <span class="contact-value"><a href="mailto:shafiq53471@gmail.com">shafiq53471@gmail.com</a></span>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact-label">Phone Number</span>
+                <span class="contact-value"><a href="tel:01792153471">01792153471</a></span>
+              </div>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="contact-detail">
+              <div class="contact-detail-icon" style="background: var(--grad-green);"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <span class="contact-label">WhatsApp Quick Chat</span>
+                <span class="contact-value"><a href="https://wa.me/8801792153471" target="_blank" rel="noopener">+880 1792153471</a></span>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <span class="contact-label">Location / Base</span>
+                <span class="contact-value">Mohammadpur, Dhaka, Bangladesh</span>
+              </div>
+            </div>
+
+            <!-- Website -->
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="fas fa-globe"></i></div>
+              <div>
+                <span class="contact-label">Portfolio Domain</span>
+                <span class="contact-value"><a href="https://www.shafiqdevs.com" target="_blank" rel="noopener">www.shafiqdevs.com</a></span>
+              </div>
+            </div>
+
+            <!-- Current Status -->
+            <div class="avail-status">
+              <span class="avail-dot"></span> Available for Software Developer Roles &amp; Contracts
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-social-row">
+              <div class="contact-social-title">Social Profiles &amp; Repositories</div>
+              <div class="contact-social-icons">
+                <a href="https://github.com/shafiq-2000" target="_blank" class="cs-icon cs-github" title="GitHub" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" class="cs-icon cs-linkedin" title="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://facebook.com" target="_blank" class="cs-icon cs-facebook" title="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://wa.me/8801792153471" target="_blank" class="cs-icon cs-whatsapp" title="WhatsApp" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form (Right 7 cols) -->
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="contact-form-panel">
+            <h3 class="text-heading fw-bold mb-2">Send a Direct Message</h3>
+            <p class="text-secondary small mb-4">
+              Fill in the form below with your project requirements or career inquiry. I respond within 24 hours.
+            </p>
+
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="fullName" class="form-label"><i class="fas fa-user me-1 text-primary"></i> Your Name *</label>
+                    <input type="text" id="fullName" class="form-control-custom" placeholder="e.g. Hasin Hayder" required />
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="email" class="form-label"><i class="fas fa-envelope me-1 text-primary"></i> Email Address *</label>
+                    <input type="email" id="email" class="form-control-custom" placeholder="e.g. contact@domain.com" required />
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="subject" class="form-label"><i class="fas fa-tag me-1 text-primary"></i> Subject *</label>
+                    <input type="text" id="subject" class="form-control-custom" placeholder="Project Inquiry / Job Opportunity" required />
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="projectType" class="form-label"><i class="fas fa-layer-group me-1 text-primary"></i> Service Category</label>
+                    <select id="projectType" class="form-control-custom">
+                      <option value="">Select Project Scope</option>
+                      <option>Backend Development (PHP / Laravel)</option>
+                      <option>RESTful API Development</option>
+                      <option>Database Optimization &amp; Normalization</option>
+                      <option>E-Commerce System</option>
+                      <option>Full-Time Software Developer Employment</option>
+                      <option>Other Technical Consulting</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-group">
+                    <label for="message" class="form-label"><i class="fas fa-comment-alt me-1 text-primary"></i> Detailed Message *</label>
+                    <textarea id="message" rows="5" class="form-control-custom" placeholder="Please describe your requirements, timeline, budget range, and preferred tech stack..." required></textarea>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" class="btn-submit">
+                    <i class="fas fa-paper-plane me-2"></i> Send Message
+                    <span class="submit-loader d-none ms-2"><i class="fas fa-spinner fa-spin"></i></span>
+                  </button>
+                  <p class="form-note">
+                    <i class="fas fa-shield-alt me-1"></i> Frontend-only demonstration message enabled. Your message will be confirmed instantly.
+                  </p>
+                </div>
+              </div>
+            </form>
+
+            <div id="formSuccess" class="form-success" style="display: none;">
+              <i class="fas fa-circle-check fs-4"></i>
+              <div>
+                <strong>Thank you! Your message was received successfully.</strong>
+                <p class="mb-0 small text-secondary">I will review your message and reply back shortly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location Showcase -->
+      <div class="mt-5 pt-4" data-aos="fade-up">
+        <div class="row align-items-center g-4 p-4 p-md-5 rounded-4 card-3d">
+          <div class="col-lg-5">
+            <span class="section-tag mb-2"><i class="fas fa-map-pin"></i> Based In Dhaka</span>
+            <h4 class="text-heading fw-bold mb-2">Mohammadpur, Dhaka, Bangladesh</h4>
+            <p class="text-secondary small leading-relaxed mb-3">
+              Conveniently situated in Dhaka's tech-friendly central hub. Readily available for in-person sprint planning, hybrid team meetings, or remote international contracts across any timezone.
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <div class="fs-2 text-primary"><i class="fas fa-clock"></i></div>
+              <div>
+                <span class="text-heading fw-semibold d-block">Timezone: BST (UTC+6)</span>
+                <span class="text-muted small">Standard Business Hours: 9:00 AM &ndash; 7:00 PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="map-frame-box text-center p-4">
+              <div class="position-relative z-1">
+                <i class="fas fa-map-location-dot fs-1 text-primary mb-3"></i>
+                <h5 class="text-heading fw-bold">Dhaka, Bangladesh</h5>
+                <p class="text-muted small mb-0">Mohammadpur &bull; Open for On-Site &amp; Remote Positions</p>
+                <div class="mt-3">
+                  <span class="project-tech-tag px-3 py-2 d-inline-block">
+                    <i class="fas fa-check-circle me-1"></i> Available for Full-Time &amp; Freelance
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frequently Asked Questions (FAQ) -->
+      <div class="mt-5 pt-4" data-aos="fade-up">
+        <div class="section-header text-center mb-4">
+          <span class="section-tag"><i class="fas fa-circle-question"></i> Clarifications</span>
+          <h3 class="section-title">Frequently Asked Questions</h3>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="accordion faq-accordion max-w-800 mx-auto" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faq1">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                What is your primary technology focus?
+              </button>
+            </h2>
+            <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                My core expertise is in backend software engineering with <strong>PHP and Laravel</strong>, paired with <strong>MySQL database optimization</strong>, RESTful API development, and modern responsive frontends using Bootstrap, Tailwind CSS, and JavaScript.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faq2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                Are you open to full-time remote or on-site opportunities?
+              </button>
+            </h2>
+            <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes. While I am currently employed as a Software Developer at Sarkar IT, I am receptive to discussions regarding challenging full-time roles, contract engineering, and high-impact SaaS development opportunities.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faq3">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                How do you handle API security and authentication?
+              </button>
+            </h2>
+            <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                I implement industry-standard token security using <strong>Laravel Sanctum</strong> for SPA and mobile clients or <strong>JWT (JSON Web Tokens)</strong> for distributed microservices, complemented by rate limiting, CORS configuration, and permission checks with Spatie.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <div class="footer-logo-mark">
+                <i class="fas fa-code"></i>
+                <span>Shafiqul<span>.dev</span></span>
+              </div>
+              <p class="footer-desc">
+                BASIS-certified Full-Stack Web Developer with 1.5+ years of experience specializing in PHP, Laravel, RESTful APIs, and MySQL. Currently developing enterprise systems at Sarkar IT.
+              </p>
+              <div class="footer-social-row">
+                <a href="https://github.com/shafiq-2000" target="_blank" class="footer-social-link" title="GitHub" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="mailto:shafiq53471@gmail.com" class="footer-social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" class="footer-social-link" title="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://facebook.com" target="_blank" class="footer-social-link" title="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-col-title">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Me</a></li>
+              <li><a href="resume.html"><i class="fas fa-chevron-right"></i> Resume &amp; Exp</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Technical Skills</a></li>
+              <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Project Gallery</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Core Technologies</h6>
+            <ul class="footer-links">
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> PHP &amp; Laravel 12</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> RESTful API &amp; JWT/Sanctum</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> MySQL Optimization &amp; 3NF</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Vue.js &amp; Alpine.js</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Apache &amp; Server Deployment</a></li>
+              <li><a href="achievements.html"><i class="fas fa-chevron-right"></i> BASIS Certification</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Stay Connected</h6>
+            <p class="small text-muted mb-2">Subscribe to receive notifications when new development case studies and technical articles are published.</p>
+            <div class="footer-newsletter-form">
+              <input type="email" placeholder="Enter your email address..." aria-label="Email Address" />
+              <button type="button" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <p>&copy; <span id="currentYear"></span> Shafiqul Islam. All Rights Reserved.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+            <p>Designed with <i class="fas fa-heart text-danger"></i> &bull; Built with Pure HTML5, CSS3, &amp; JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JS Dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Master JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

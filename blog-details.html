@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Technical Tutorial — Deep dive article on backend engineering by Shafiqul Islam." />
+  <meta name="keywords" content="Laravel API Tutorial, PHP Best Practices, MySQL Query Optimization, Shafiqul Islam Article" />
+  <meta name="author" content="Shafiqul Islam" />
+
+  <title>Article Reader | Shafiqul Islam — Software Developer &amp; Laravel Specialist</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- AOS Animation CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    .article-container {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 40px;
+    }
+    .article-body h2 {
+      color: var(--text-heading);
+      font-weight: 800;
+      font-size: 1.6rem;
+      margin-top: 35px;
+      margin-bottom: 16px;
+    }
+    .article-body h3 {
+      color: var(--text-heading);
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-top: 25px;
+      margin-bottom: 12px;
+    }
+    .article-body p {
+      color: var(--text-secondary);
+      line-height: 1.85;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+    .callout-box {
+      background: linear-gradient(145deg, #FFFFFF, #CBEEF3);
+      border: 1px solid var(--bg-sky);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 12px 12px 0;
+      padding: 18px 22px;
+      margin: 25px 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .callout-box p {
+      margin: 0;
+      color: var(--text-heading);
+      font-size: 0.95rem;
+    }
+    .code-preview-card {
+      background: linear-gradient(155deg, #F0F9FF 0%, #E0F2FE 100%);
+      border: 1px solid var(--bg-sky);
+      border-radius: 14px;
+      padding: 22px;
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      color: var(--text-heading);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+    }
+    .author-bio-card {
+      background: var(--card-bg-2);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      margin-top: 45px;
+    }
+    .author-bio-avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: var(--grad-purple);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-icon);
+    }
+    .comment-item {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+      margin-bottom: 15px;
+      box-shadow: var(--shadow-sm);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== PAGE LOADER ========== -->
+  <div id="page-loader">
+    <div class="loader-logo">&lt;Shafiqul.dev /&gt;</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon"><i class="fas fa-code"></i></span>
+        <span>Shafiqul<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="hero-bg-blob blob1"></div>
+    <div class="hero-bg-blob blob2"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container">
+      <div class="page-hero-content" data-aos="fade-up">
+        <div class="page-hero-tag" id="articleCategoryTag">
+          <i class="fas fa-tag"></i> Laravel Architecture
+        </div>
+        <h1 class="page-hero-title fs-2 fs-md-1" id="articleTitle">
+          Best Practices for Clean <span>RESTful API Design</span> in Laravel
+        </h1>
+        <p class="page-hero-desc" id="articleExcerpt">
+          A hands-on guide covering API resources, form requests, repository patterns, rate limiting, and Sanctum tokens for production applications.
+        </p>
+
+        <div class="breadcrumb-wrap">
+          <ul class="breadcrumb-custom">
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></li>
+            <li class="active">Article</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ARTICLE CONTENT SECTION ========== -->
+  <section class="section-blog section-padding">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Main Article Column (Left 8 cols) -->
+        <div class="col-lg-8" data-aos="fade-right">
+          <div class="article-container">
+            <!-- Article Header Meta -->
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 pb-4 mb-4 border-bottom border-secondary border-opacity-10">
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar-initials" style="width: 44px; height: 44px; font-size: 1rem; background: var(--grad-purple); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff;">
+                  SI
+                </div>
+                <div>
+                  <span class="text-heading fw-bold d-block">Shafiqul Islam</span>
+                  <span class="small text-muted">Software Developer @ Sarkar IT</span>
+                </div>
+              </div>
+              <div class="small text-muted d-flex align-items-center gap-3">
+                <span><i class="fas fa-calendar-alt text-primary me-1"></i> Technical Guide</span>
+                <span><i class="fas fa-clock text-accent me-1"></i> 7 min read</span>
+              </div>
+            </div>
+
+            <!-- Article Body -->
+            <div class="article-body">
+              <p>
+                In today's interconnected web and mobile ecosystem, backend systems must deliver robust, stateless, and predictable API endpoints. When working with <strong>Laravel</strong>, following established design conventions ensures that your application remains maintainable, scalable, and easy to document.
+              </p>
+
+              <h2>1. Decoupling Responses with API Resources</h2>
+              <p>
+                Directly returning Eloquent models from controller actions exposes internal database columns and introduces breaking changes whenever database migrations run. Laravel's <code>JsonResource</code> layer creates an abstraction layer between your database schema and your client contract:
+              </p>
+
+              <div class="callout-box">
+                <p>
+                  <strong><i class="fas fa-lightbulb text-warning me-2"></i> Architecture Rule:</strong> Always encapsulate outgoing models inside dedicated API Resource classes. This permits computed fields, date formatting, and conditional attribute loading.
+                </p>
+              </div>
+
+              <h2>2. Centralized Validation with Form Requests</h2>
+              <p>
+                Keep controllers lean by extracting incoming payload validation into dedicated <code>FormRequest</code> classes. This approach separates business authorization from validation rules and ensures that invalid requests never reach your core business services:
+              </p>
+
+              <pre class="code-preview-card"><code>// app/Http/Requests/StoreTransactionRequest.php
+public function rules(): array
+{
+    return [
+        'company_id'     => ['required', 'exists:companies,id'],
+        'amount'         => ['required', 'numeric', 'min:0.01'],
+        'transaction_type' => ['required', 'in:credit,debit'],
+        'reference_note' => ['nullable', 'string', 'max:255'],
+    ];
+}</code></pre>
+
+              <h2>3. Stateless Authentication with Laravel Sanctum &amp; JWT</h2>
+              <p>
+                For single-page applications (SPAs) and mobile backends, <strong>Laravel Sanctum</strong> offers lightweight token issuing without the operational overhead of a complete OAuth2 server. Tokens can be given specific abilities (scopes) to restrict what third-party consumers can access.
+              </p>
+
+              <h2>4. Error Handling and Standardized JSON Schemas</h2>
+              <p>
+                Predictability is the most critical attribute of an enterprise API. Ensure that both success and error responses conform to a unified contract structure:
+              </p>
+
+              <pre class="code-preview-card"><code>// Standard API Response Payload
+{
+  "success": true,
+  "message": "Transaction recorded successfully",
+  "data": {
+    "transaction_id": "TXN-90214",
+    "amount": 2500.00,
+    "status": "cleared"
+  },
+  "errors": null
+}</code></pre>
+
+              <h2>Summary &amp; Key Takeaways</h2>
+              <p>
+                By combining Eloquent API Resources, custom Form Requests, atomic database transactions, and Sanctum token guards, your Laravel backend is prepared to support mobile apps, third-party integrations, and enterprise client workloads with maximum uptime.
+              </p>
+            </div>
+
+            <!-- Author Bio Card -->
+            <div class="author-bio-card">
+              <div class="author-bio-avatar">SI</div>
+              <div>
+                <h5 class="text-heading fw-bold mb-1">Written by Shafiqul Islam</h5>
+                <p class="text-primary-light small mb-2">Software Developer &bull; Backend Specialist</p>
+                <p class="text-muted small mb-0">
+                  Computer Science graduate from Bangladesh University. Currently developing backend web &amp; mobile solutions at Sarkar IT using PHP, Laravel, and MySQL.
+                </p>
+              </div>
+            </div>
+
+            <!-- Comments Section (Frontend Demo) -->
+            <div class="mt-5 pt-4 border-top border-secondary border-opacity-10">
+              <h4 class="text-heading fw-bold mb-4"><i class="fas fa-comments text-primary me-2"></i> Discussion &amp; Feedback</h4>
+
+              <div class="comment-item">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <strong class="text-heading">Alex Morgan</strong>
+                  <span class="text-muted small">2 days ago</span>
+                </div>
+                <p class="text-secondary small mb-0">Great breakdown of API Resources! Using Form Requests has cleaned up our controllers tremendously.</p>
+              </div>
+
+              <!-- Comment Form -->
+              <div class="mt-4 p-4 rounded-3 card-3d">
+                <h5 class="text-heading fw-bold mb-3">Leave a Comment</h5>
+                <form id="commentForm">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <input type="text" class="form-control-custom" placeholder="Your Name" required />
+                    </div>
+                    <div class="col-md-6">
+                      <input type="email" class="form-control-custom" placeholder="Your Email" required />
+                    </div>
+                    <div class="col-12">
+                      <textarea rows="3" class="form-control-custom" placeholder="Share your perspective or ask a question..." required></textarea>
+                    </div>
+                    <div class="col-12">
+                      <button type="submit" class="btn-cv-primary">
+                        <i class="fas fa-paper-plane me-1"></i> Post Comment
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar (Right 4 cols) -->
+        <div class="col-lg-4" data-aos="fade-left">
+          <!-- Recent Articles Card -->
+          <div class="project-hero-card mb-4">
+            <h5 class="text-heading fw-bold mb-3">Related Technical Guides</h5>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-3 pb-3 border-bottom border-secondary border-opacity-10">
+                <a href="blog-details.html?post=mysql-optimization" class="text-heading text-decoration-none fw-semibold d-block">
+                  <i class="fas fa-chevron-right text-primary me-2"></i> MySQL Query Optimization
+                </a>
+                <span class="text-muted small">Composite indexing and EXPLAIN plans</span>
+              </li>
+              <li class="mb-3 pb-3 border-bottom border-secondary border-opacity-10">
+                <a href="blog-details.html?post=laravel-vue-spa" class="text-heading text-decoration-none fw-semibold d-block">
+                  <i class="fas fa-chevron-right text-primary me-2"></i> Laravel &amp; Vue.js SPAs
+                </a>
+                <span class="text-muted small">Axios token interceptors &amp; state</span>
+              </li>
+              <li class="mb-3 pb-3 border-bottom border-secondary border-opacity-10">
+                <a href="blog-details.html?post=web-security-php" class="text-heading text-decoration-none fw-semibold d-block">
+                  <i class="fas fa-chevron-right text-primary me-2"></i> Web Application Security
+                </a>
+                <span class="text-muted small">Mitigating SQL Injection &amp; CSRF</span>
+              </li>
+              <li>
+                <a href="blog-details.html?post=solid-principles-php" class="text-heading text-decoration-none fw-semibold d-block">
+                  <i class="fas fa-chevron-right text-primary me-2"></i> SOLID Principles in PHP
+                </a>
+                <span class="text-muted small">Refactoring for testable code</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Topics / Tags Card -->
+          <div class="project-hero-card mb-4">
+            <h5 class="text-heading fw-bold mb-3">Browse by Topic</h5>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="blog.html" class="project-tech-tag text-decoration-none">Laravel 12</a>
+              <a href="blog.html" class="project-tech-tag text-decoration-none">PHP 8</a>
+              <a href="blog.html" class="project-tech-tag text-decoration-none">REST APIs</a>
+              <a href="blog.html" class="project-tech-tag text-decoration-none">MySQL</a>
+              <a href="blog.html" class="project-tech-tag text-decoration-none">Sanctum</a>
+              <a href="blog.html" class="project-tech-tag text-decoration-none">Clean Code</a>
+              <a href="blog.html" class="project-tech-tag text-decoration-none">Spatie</a>
+            </div>
+          </div>
+
+          <!-- Quick Connect -->
+          <div class="project-hero-card">
+            <h5 class="text-heading fw-bold mb-2">Have a Question?</h5>
+            <p class="text-secondary small mb-3">Reach out directly to discuss architecture, development contracts, or full-time opportunities.</p>
+            <a href="contact.html" class="btn-primary-hero w-100 justify-content-center">
+              <i class="fas fa-paper-plane me-2"></i> Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <div class="footer-logo-mark">
+                <i class="fas fa-code"></i>
+                <span>Shafiqul<span>.dev</span></span>
+              </div>
+              <p class="footer-desc">
+                BASIS-certified Full-Stack Web Developer with 1.5+ years of experience specializing in PHP, Laravel, RESTful APIs, and MySQL. Currently developing enterprise systems at Sarkar IT.
+              </p>
+              <div class="footer-social-row">
+                <a href="https://github.com/shafiq-2000" target="_blank" class="footer-social-link" title="GitHub" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="mailto:shafiq53471@gmail.com" class="footer-social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" class="footer-social-link" title="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://facebook.com" target="_blank" class="footer-social-link" title="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-col-title">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Me</a></li>
+              <li><a href="resume.html"><i class="fas fa-chevron-right"></i> Resume &amp; Exp</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Technical Skills</a></li>
+              <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Project Gallery</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Core Technologies</h6>
+            <ul class="footer-links">
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> PHP &amp; Laravel 12</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> RESTful API &amp; JWT/Sanctum</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> MySQL Optimization &amp; 3NF</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Vue.js &amp; Alpine.js</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Apache &amp; Server Deployment</a></li>
+              <li><a href="achievements.html"><i class="fas fa-chevron-right"></i> BASIS Certification</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Stay Connected</h6>
+            <p class="small text-muted mb-2">Subscribe to receive notifications when new development case studies and technical articles are published.</p>
+            <div class="footer-newsletter-form">
+              <input type="email" placeholder="Enter your email address..." aria-label="Email Address" />
+              <button type="button" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <p>&copy; <span id="currentYear"></span> Shafiqul Islam. All Rights Reserved.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+            <p>Designed with <i class="fas fa-heart text-danger"></i> &bull; Built with Pure HTML5, CSS3, &amp; JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JS Dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Master JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Comment submission handler (frontend demo)
+    document.getElementById('commentForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('Thank you for your comment! In production, comments will undergo editorial approval.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>

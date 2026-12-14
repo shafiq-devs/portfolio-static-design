@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Shafiqul Islam — Software Developer & Laravel Specialist. BASIS-certified Full-Stack Web Developer with 1.5+ years of professional experience in PHP, Laravel, MySQL, and RESTful APIs." />
+  <meta name="keywords" content="Shafiqul Islam, About, Software Developer, Laravel Developer, PHP Developer, Bangladesh, Full-Stack" />
+  <meta name="author" content="Shafiqul Islam" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="About Me | Shafiqul Islam — Software Developer" />
+  <meta property="og:description" content="BASIS-certified Full-Stack Web Developer specializing in PHP/Laravel with 1.5+ years of professional experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.shafiqdevs.com/about.html" />
+
+  <title>About Me | Shafiqul Islam — Software Developer &amp; Laravel Specialist</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- AOS Animation -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <!-- Swiper -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" rel="stylesheet" />
+  <!-- GLightbox -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/css/glightbox.min.css" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    /* =============================================
+       PAGE-SPECIFIC 3D LIGHT STYLES FOR ABOUT.HTML
+    ============================================= */
+
+    .page-hero-shape {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      opacity: 0.7;
+      box-shadow: inset -16px -20px 40px rgba(15, 82, 186, 0.14), inset 14px 14px 32px rgba(255, 255, 255, 0.9), 0 24px 60px rgba(11, 31, 58, 0.08);
+    }
+    .page-hero-shape.s1 {
+      width: 380px; height: 380px;
+      background: radial-gradient(circle at 30% 30%, #FFFFFF 0%, #CBEEF3 48%, #A2D2FF 100%);
+      top: -110px; right: -90px;
+    }
+    .page-hero-shape.s2 {
+      width: 280px; height: 280px;
+      background: radial-gradient(circle at 30% 30%, #FFFFFF 0%, #BDE0FE 55%, #A2D2FF 100%);
+      bottom: -80px; left: 8%;
+    }
+    .page-breadcrumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--card-border);
+      padding: 6px 16px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-sm);
+    }
+    .page-breadcrumb a {
+      color: var(--text-secondary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .page-breadcrumb a:hover { color: var(--primary); }
+    .page-breadcrumb i { font-size: 0.65rem; }
+    .page-breadcrumb .current { color: var(--primary); font-weight: 700; }
+
+    .section-divider.left { margin-left: 0; }
+
+    /* ---- About Section ---- */
+    .section-about-main {
+      background:
+        radial-gradient(circle at 90% 15%, rgba(203, 238, 243, 0.7) 0%, transparent 45%),
+        #FFFFFF;
+    }
+    .about-visual-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .about-img-wrapper {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #0F52BA 0%, #0284C7 55%, #A2D2FF 100%);
+      border: 4px solid #FFFFFF;
+      aspect-ratio: 1;
+      height: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-lg);
+    }
+    .about-img-wrapper::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.35) 0%, transparent 55%);
+    }
+    .about-initials {
+      font-size: 5rem;
+      font-weight: 900;
+      color: #FFFFFF;
+      position: relative;
+      z-index: 1;
+      letter-spacing: -4px;
+      line-height: 1;
+      text-shadow: 0 6px 18px rgba(11, 31, 58, 0.25);
+    }
+    .about-img-wrapper .floating-tech {
+      position: absolute;
+      bottom: 1.2rem;
+      left: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      z-index: 2;
+    }
+    .tech-pill {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(162, 210, 255, 0.95);
+      color: var(--text-heading);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      box-shadow: 0 4px 12px rgba(11, 31, 58, 0.14);
+    }
+    .tech-pill i { color: var(--primary); }
+    .about-mini-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+    .about-mini-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 1.2rem 1rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: var(--ease);
+    }
+    .about-mini-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-md);
+    }
+    .about-mini-card .mc-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      margin: 0 auto 0.65rem;
+      box-shadow: var(--shadow-icon);
+    }
+    .mc-icon.icon-exp  { background: var(--grad-purple); color: #FFFFFF; }
+    .mc-icon.icon-cert { background: var(--grad-orange); color: #FFFFFF; }
+    .about-mini-card .mc-num {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      line-height: 1;
+      display: block;
+    }
+    .about-mini-card .mc-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      display: block;
+      margin-top: 0.3rem;
+      font-weight: 600;
+    }
+
+    /* About Content Right */
+    .about-name {
+      font-size: 2.4rem;
+      font-weight: 900;
+      color: var(--text-heading);
+      line-height: 1.1;
+      margin-bottom: 0.4rem;
+    }
+    .about-role {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--primary);
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+    .about-role::before {
+      content: '';
+      width: 22px;
+      height: 2.5px;
+      background: var(--grad-purple);
+      border-radius: 999px;
+      display: inline-block;
+    }
+    .about-bio {
+      color: var(--text-secondary);
+      font-size: 0.97rem;
+      line-height: 1.85;
+      margin-bottom: 1rem;
+    }
+    .about-info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1.8rem 0;
+    }
+    .about-info-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 15px;
+      padding: 1rem 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--ease);
+    }
+    .about-info-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-md);
+    }
+    .about-info-card .ic-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--grad-purple);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      font-size: 1rem;
+      flex-shrink: 0;
+      box-shadow: 0 6px 14px rgba(15, 82, 186, 0.25);
+    }
+    .about-info-card .ic-label {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 700;
+      margin-bottom: 0.15rem;
+    }
+    .about-info-card .ic-value {
+      font-size: 0.89rem;
+      font-weight: 700;
+      color: var(--text-heading);
+      display: block;
+    }
+    .about-cta-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+    .btn-about-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--grad-purple);
+      color: #FFFFFF;
+      border: none;
+      padding: 0.8rem 1.9rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      box-shadow: 0 10px 24px -6px rgba(15, 82, 186, 0.42);
+      transition: var(--ease);
+    }
+    .btn-about-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px -6px rgba(15, 82, 186, 0.52);
+      color: #FFFFFF;
+    }
+    .btn-about-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #FFFFFF;
+      color: var(--text-heading);
+      border: 1.5px solid var(--bg-sky);
+      padding: 0.8rem 1.9rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      box-shadow: var(--shadow-sm);
+      transition: var(--ease);
+    }
+    .btn-about-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #CBEEF3;
+      transform: translateY(-3px);
+    }
+
+    /* ---- Timeline (Career Journey) ---- */
+    .section-timeline {
+      background: linear-gradient(170deg var(--in-oklab), #CBEEF3 0%, #BDE0FE 55%, #FFFFFF 100%);
+    }
+    .timeline-container {
+      position: relative;
+      padding-left: 0;
+    }
+    .timeline-container::before {
+      content: '';
+      position: absolute;
+      left: 24px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(to bottom, #0F52BA, #0284C7, #A2D2FF);
+      border-radius: 999px;
+    }
+    .timeline-entry {
+      position: relative;
+      padding-left: 72px;
+      margin-bottom: 2.5rem;
+    }
+    .timeline-entry:last-child { margin-bottom: 0; }
+    .section-timeline .tl-dot {
+      position: absolute;
+      left: 0;
+      top: 4px;
+      transform: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      color: #FFFFFF;
+      border: 4px solid #FFFFFF;
+      z-index: 2;
+      box-shadow: var(--shadow-icon);
+    }
+    .tl-dot.work   { background: var(--grad-purple); }
+    .tl-dot.cert   { background: var(--grad-orange); }
+    .tl-dot.course { background: var(--grad-blue); }
+    .tl-dot.edu    { background: var(--grad-green); }
+    .section-timeline .tl-card {
+      max-width: 100%;
+      border-radius: 20px;
+      padding: 1.6rem 1.75rem;
+      position: relative;
+      transition: var(--ease);
+    }
+    .section-timeline .tl-card:hover {
+      transform: translateX(6px);
+      box-shadow: var(--shadow-lg);
+    }
+    .tl-date-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: linear-gradient(145deg, #FFFFFF, #CBEEF3);
+      border: 1px solid rgba(162, 210, 255, 0.9);
+      color: var(--primary);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.25rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+    .tl-current-badge {
+      background: linear-gradient(145deg, #FFFFFF, #CBEEF3);
+      border: 1px solid rgba(4, 120, 87, 0.35);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.25rem 0.85rem;
+      border-radius: 999px;
+      margin-left: 0.5rem;
+    }
+    .tl-current-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .section-timeline .tl-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin-bottom: 0.3rem;
+    }
+    .section-timeline .tl-org {
+      color: var(--primary);
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem 0.45rem;
+      line-height: 1.5;
+    }
+    .section-timeline .tl-desc {
+      color: var(--text-secondary);
+      font-size: 0.91rem;
+      line-height: 1.72;
+      margin-bottom: 0.85rem;
+    }
+
+    /* ---- Skills Section ---- */
+    .section-skills-about {
+      background: #FFFFFF;
+    }
+    .skill-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 1.8rem 1.6rem;
+      height: 100%;
+      box-shadow: var(--shadow-sm);
+      transition: var(--ease);
+    }
+    .skill-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-lg);
+    }
+    .skill-card-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(162, 210, 255, 0.55);
+    }
+    .skill-card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      color: #FFFFFF;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-icon);
+    }
+    .gradient-backend  { background: var(--grad-purple); }
+    .gradient-frontend { background: var(--grad-orange); }
+    .gradient-db       { background: var(--grad-blue); }
+    .gradient-devops   { background: var(--grad-green); }
+    .skill-card-header h4 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin: 0;
+    }
+    .skill-item-bar { margin-bottom: 1rem; }
+    .skill-item-bar:last-child { margin-bottom: 0; }
+    .skill-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.4rem;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .skill-label-row span:first-child { display: flex; align-items: center; gap: 0.4rem; }
+    .skill-label-row span:last-child {
+      font-size: 0.8rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .skill-bar {
+      height: 7px;
+      background: rgba(11, 31, 58, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .skill-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--grad-purple);
+      width: 0%;
+      transition: width 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    /* ---- Soft Skills ---- */
+    .section-soft-skills {
+      background: linear-gradient(175deg var(--in-oklab), #CBEEF3 0%, #FFFFFF 100%);
+    }
+    .soft-skill-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 1.8rem 1.3rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: var(--ease);
+      height: 100%;
+    }
+    .soft-skill-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--card-border-hover);
+    }
+    .ss-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #FFFFFF, #BDE0FE);
+      border: 1px solid rgba(162, 210, 255, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin: 0 auto 1rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--ease);
+    }
+    .soft-skill-card:hover .ss-icon {
+      background: var(--grad-purple);
+      color: #FFFFFF;
+      border-color: transparent;
+      box-shadow: var(--shadow-icon);
+    }
+    .ss-name {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+    .ss-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* ---- Interests Section ---- */
+    .section-interests {
+      background: #FFFFFF;
+    }
+    .interest-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      height: 100%;
+      box-shadow: var(--shadow-sm);
+      transition: var(--ease);
+      position: relative;
+      overflow: hidden;
+    }
+    .interest-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-lg);
+    }
+    .interest-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      color: #FFFFFF;
+      margin: 0 auto 1.2rem;
+      box-shadow: var(--shadow-icon);
+    }
+    .interest-icon.i1 { background: var(--grad-purple); }
+    .interest-icon.i2 { background: var(--grad-orange); }
+    .interest-icon.i3 { background: var(--grad-blue); }
+    .interest-icon.i4 { background: var(--grad-green); }
+    .interest-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin-bottom: 0.5rem;
+    }
+    .interest-desc {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* ---- Languages Section ---- */
+    .section-languages {
+      background: linear-gradient(175deg var(--in-oklab), #BDE0FE 0%, #CBEEF3 55%, #FFFFFF 100%);
+    }
+    .lang-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: var(--ease);
+    }
+    .lang-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-lg);
+    }
+    .lang-flag {
+      font-size: 3rem;
+      margin-bottom: 0.8rem;
+      display: block;
+    }
+    .lang-name {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin-bottom: 0.3rem;
+    }
+    .lang-level {
+      display: inline-block;
+      background: linear-gradient(145deg, #FFFFFF, #CBEEF3);
+      border: 1px solid rgba(162, 210, 255, 0.9);
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.9rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 1rem;
+    }
+    .lang-dots {
+      display: flex;
+      justify-content: center;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+    .lang-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(11, 31, 58, 0.12);
+    }
+    .lang-dot.filled { background: var(--grad-purple); }
+
+    @media (max-width: 768px) {
+      .about-info-grid { grid-template-columns: 1fr; }
+      .about-mini-cards { grid-template-columns: 1fr 1fr; }
+      .about-name { font-size: 1.9rem; }
+      .timeline-container::before { left: 20px; }
+      .timeline-entry { padding-left: 58px; }
+      .section-timeline .tl-dot { width: 42px; height: 42px; font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==========================================
+     PAGE LOADER
+========================================== -->
+<div id="page-loader">
+  <div class="loader-logo">Shafiqul<span style="color:#0284C7;">.dev</span></div>
+  <div class="loader-bar">
+    <div class="loader-fill"></div>
+  </div>
+</div>
+
+<!-- ==========================================
+     NAVBAR
+========================================== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-icon"><i class="fas fa-code"></i></span>
+      <span>Shafiqul<span class="brand-dot">.</span>dev</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+        <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ==========================================
+     PAGE HERO
+========================================== -->
+<section class="page-hero">
+  <div class="page-hero-shape s1"></div>
+  <div class="page-hero-shape s2"></div>
+  <div class="container">
+    <div class="page-hero-content" data-aos="fade-up" data-aos-duration="800">
+      <div class="page-hero-tag">
+        <i class="fas fa-user-circle"></i> About Me
+      </div>
+      <h1 class="page-hero-title">Who I Am</h1>
+      <nav class="page-breadcrumb" aria-label="breadcrumb">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span class="current">About</span>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     MAIN ABOUT SECTION
+========================================== -->
+<section class="section-about-main section-padding">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Left: Visual Card -->
+      <div class="col-lg-5" data-aos="fade-right" data-aos-duration="800">
+        <div class="about-visual-card">
+          <!-- Profile Image Placeholder -->
+          <div class="about-img-wrapper">
+            <div class="about-initials">SI</div>
+            <div class="floating-tech">
+              <span class="tech-pill"><i class="fab fa-php"></i> PHP</span>
+              <span class="tech-pill"><i class="fas fa-fire"></i> Laravel</span>
+              <span class="tech-pill"><i class="fas fa-database"></i> MySQL</span>
+              <span class="tech-pill"><i class="fab fa-vuejs"></i> Vue.js</span>
+            </div>
+          </div>
+          <!-- Mini stat cards -->
+          <div class="about-mini-cards">
+            <div class="about-mini-card">
+              <div class="mc-icon icon-exp"><i class="fas fa-briefcase"></i></div>
+              <span class="mc-num">1.5+</span>
+              <span class="mc-label">Years Experience</span>
+            </div>
+            <div class="about-mini-card">
+              <div class="mc-icon icon-cert"><i class="fas fa-certificate"></i></div>
+              <span class="mc-num">BASIS</span>
+              <span class="mc-label">Certified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Content -->
+      <div class="col-lg-7" data-aos="fade-left" data-aos-duration="800" data-aos-delay="150">
+        <div class="about-content-right">
+          <div class="section-tag mb-3">Get to Know Me</div>
+          <h2 class="about-name">Shafiqul Islam</h2>
+          <p class="about-role">Software Developer &amp; Laravel Specialist</p>
+
+          <p class="about-bio">
+            I am a passionate Computer Science graduate and Full-Stack Web Developer with a strong focus on backend engineering using PHP and the Laravel framework. With 1.5+ years of hands-on professional experience at <strong style="color:var(--primary);">Sarkar IT</strong>, I specialize in building secure, scalable, and clean web applications that solve real-world business problems.
+          </p>
+          <p class="about-bio">
+            I hold a <strong style="color:var(--primary);">B.Sc. in Computer Science &amp; Engineering</strong> from Bangladesh University (CGPA 3.68/4.00) and am proud to be <strong style="color:var(--primary);">BASIS certified</strong> after completing 240 hours of professional training at PencilBox Training Institute. I further deepened my expertise through a one-year comprehensive course on PHP, Laravel, and Vue.js at Ostad Platform.
+          </p>
+          <p class="about-bio">
+            My daily work involves developing RESTful APIs, integrating third-party services, optimizing MySQL databases, and deploying applications to production servers. I believe in writing clean, maintainable code following SOLID principles and leveraging powerful packages like Spatie to deliver high-quality solutions efficiently.
+          </p>
+
+          <!-- Info Grid -->
+          <div class="about-info-grid">
+            <div class="about-info-card">
+              <div class="ic-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div>
+                <span class="ic-label">Qualification</span>
+                <span class="ic-value">B.Sc. in CSE</span>
+              </div>
+            </div>
+            <div class="about-info-card">
+              <div class="ic-icon"><i class="fas fa-briefcase"></i></div>
+              <div>
+                <span class="ic-label">Experience</span>
+                <span class="ic-value">1.5+ Years</span>
+              </div>
+            </div>
+            <div class="about-info-card">
+              <div class="ic-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="ic-label">Location</span>
+                <span class="ic-value">Dhaka, Bangladesh</span>
+              </div>
+            </div>
+            <div class="about-info-card">
+              <div class="ic-icon"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <span class="ic-label">Availability</span>
+                <span class="ic-value">Open to Work</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="about-cta-wrap">
+            <a href="assets/documents/shafiqul-islam-cv.pdf" download class="btn-about-primary">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+            <a href="contact.html" class="btn-about-outline">
+              <i class="fas fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     CAREER JOURNEY (TIMELINE)
+========================================== -->
+<section class="section-timeline section-padding">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="section-tag">My Journey</span>
+      <h2 class="section-title">Career Journey</h2>
+      <div class="section-divider mx-auto"></div>
+      <p class="section-sub mx-auto mt-3">A timeline of my professional growth, education, and training milestones.</p>
+    </div>
+
+    <div class="row justify-content-center mt-5">
+      <div class="col-lg-9">
+        <div class="timeline-container">
+
+          <!-- Entry 1: Current Job -->
+          <div class="timeline-entry" data-aos="fade-up" data-aos-delay="0">
+            <div class="tl-dot work"><i class="fas fa-briefcase"></i></div>
+            <div class="tl-card">
+              <div>
+                <span class="tl-date-badge"><i class="fas fa-calendar-alt"></i> Jan 2025 – Present</span>
+                <span class="tl-current-badge">Currently Here</span>
+              </div>
+              <h4 class="tl-title">Software Developer</h4>
+              <p class="tl-org"><i class="fas fa-building"></i> Sarkar IT — <a href="https://sarkarit.com" target="_blank" style="color: var(--primary); text-decoration: none;">sarkarit.com</a>, Mohammadpur, Dhaka</p>
+              <p class="tl-desc">Working as a backend developer responsible for building and maintaining web and mobile applications. Key responsibilities include designing RESTful APIs, integrating third-party services (payment gateways, courier APIs), optimizing MySQL database queries, managing server deployments on cPanel/VPS, and contributing to UI design with Bootstrap and Tailwind CSS.</p>
+              <div class="tl-tags">
+                <span class="tl-tag">PHP</span>
+                <span class="tl-tag">Laravel</span>
+                <span class="tl-tag">RESTful API</span>
+                <span class="tl-tag">MySQL</span>
+                <span class="tl-tag">Sanctum/JWT</span>
+                <span class="tl-tag">Server Deployment</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Entry 2: Ostad Platform -->
+          <div class="timeline-entry" data-aos="fade-up" data-aos-delay="100">
+            <div class="tl-dot course"><i class="fas fa-laptop-code"></i></div>
+            <div class="tl-card">
+              <div>
+                <span class="tl-date-badge"><i class="fas fa-calendar-alt"></i> Sep 2023 – Apr 2024</span>
+              </div>
+              <h4 class="tl-title">PHP / Laravel / Vue.js Course</h4>
+              <p class="tl-org"><i class="fas fa-building"></i> Ostad Platform — Online (1-Year Program)</p>
+              <p class="tl-desc">Completed an intensive 1-year structured course covering modern PHP development, the Laravel framework, and Vue.js for the frontend. Gained practical skills through project-based learning, covering topics like authentication, API development, Eloquent ORM, and component-based UI design.</p>
+              <div class="tl-tags">
+                <span class="tl-tag">PHP</span>
+                <span class="tl-tag">Laravel</span>
+                <span class="tl-tag">Vue.js</span>
+                <span class="tl-tag">Eloquent ORM</span>
+                <span class="tl-tag">1-Year Program</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Entry 3: PencilBox / BASIS -->
+          <div class="timeline-entry" data-aos="fade-up" data-aos-delay="150">
+            <div class="tl-dot cert"><i class="fas fa-certificate"></i></div>
+            <div class="tl-card">
+              <div>
+                <span class="tl-date-badge"><i class="fas fa-calendar-alt"></i> May 2023 – Aug 2023</span>
+              </div>
+              <h4 class="tl-title">BASIS Certified — Backend Development Training</h4>
+              <p class="tl-org"><i class="fas fa-building"></i> PencilBox Training Institute — Dhaka, Bangladesh</p>
+              <p class="tl-desc">Successfully completed a rigorous 240-hour professional training program recognized by BASIS (Bangladesh Association of Software and Information Services). The program covered backend software development with hands-on real-world projects, industry best practices, and professional development workflows.</p>
+              <div class="tl-tags">
+                <span class="tl-tag">BASIS Certified</span>
+                <span class="tl-tag">240 Hours</span>
+                <span class="tl-tag">Backend Development</span>
+                <span class="tl-tag">Real Projects</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Entry 4: B.Sc. CSE -->
+          <div class="timeline-entry" data-aos="fade-up" data-aos-delay="200">
+            <div class="tl-dot edu"><i class="fas fa-university"></i></div>
+            <div class="tl-card">
+              <div>
+                <span class="tl-date-badge"><i class="fas fa-calendar-alt"></i> 2019 – 2024</span>
+              </div>
+              <h4 class="tl-title">B.Sc. in Computer Science &amp; Engineering</h4>
+              <p class="tl-org"><i class="fas fa-university"></i> Bangladesh University — Dhaka, Bangladesh</p>
+              <p class="tl-desc">Earned a Bachelor of Science degree in Computer Science &amp; Engineering with a CGPA of <strong style="color:var(--primary);">3.68 / 4.00</strong>. The curriculum provided a strong foundation in algorithms, data structures, software engineering, database systems, computer networks, and web technologies.</p>
+              <div class="tl-tags">
+                <span class="tl-tag">CGPA 3.68/4.00</span>
+                <span class="tl-tag">Software Engineering</span>
+                <span class="tl-tag">Database Systems</span>
+                <span class="tl-tag">Algorithms</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Entry 5: HSC -->
+          <div class="timeline-entry" data-aos="fade-up" data-aos-delay="250">
+            <div class="tl-dot edu"><i class="fas fa-school"></i></div>
+            <div class="tl-card">
+              <div>
+                <span class="tl-date-badge"><i class="fas fa-calendar-alt"></i> 2016 – 2018</span>
+              </div>
+              <h4 class="tl-title">HSC — Higher Secondary Certificate (Science)</h4>
+              <p class="tl-org"><i class="fas fa-school"></i> Khan Bahadur College</p>
+              <p class="tl-desc">Completed Higher Secondary Certificate in Science with a GPA of <strong style="color:var(--primary);">3.44 / 5.00</strong>. Studied Physics, Chemistry, Mathematics, and Biology, building a strong analytical and scientific foundation.</p>
+              <div class="tl-tags">
+                <span class="tl-tag">GPA 3.44/5</span>
+                <span class="tl-tag">Science Group</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     SKILLS OVERVIEW
+========================================== -->
+<section class="section-skills-about section-padding">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="section-tag">My Expertise</span>
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="section-divider mx-auto"></div>
+      <p class="section-sub mx-auto mt-3">A comprehensive overview of my technical proficiency across different technology stacks.</p>
+    </div>
+
+    <div class="row g-4 mt-3">
+      <!-- Backend -->
+      <div class="col-lg-6" data-aos="fade-right" data-aos-delay="0">
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon gradient-backend"><i class="fas fa-server"></i></div>
+            <h4>Backend Development</h4>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fab fa-php text-indigo"></i> PHP</span>
+                <span>93%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="93"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-fire text-red"></i> Laravel</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-plug text-cyan"></i> RESTful API</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-layer-group text-pink"></i> MVC Architecture</span>
+                <span>92%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-lock text-lime"></i> Laravel Sanctum / JWT</span>
+                <span>87%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-boxes text-orange"></i> Spatie Packages</span>
+                <span>82%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frontend -->
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon gradient-frontend"><i class="fas fa-paint-brush"></i></div>
+            <h4>Frontend Development</h4>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fab fa-html5 text-orange"></i> HTML5</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fab fa-css3-alt text-blue"></i> CSS3</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fab fa-bootstrap text-purple"></i> Bootstrap 5</span>
+                <span>92%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fab fa-js-square text-yellow"></i> JavaScript (ES6+)</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fab fa-vuejs text-green"></i> Vue.js</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-exchange-alt text-teal"></i> AJAX / Axios</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Database -->
+      <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon gradient-db"><i class="fas fa-database"></i></div>
+            <h4>Database &amp; Storage</h4>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-database text-orange2"></i> MySQL</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-table text-cyan"></i> Database Design</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-bolt text-yellow"></i> Query Optimization</span>
+                <span>82%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-code-branch text-purple"></i> Eloquent ORM</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DevOps / Server -->
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon gradient-devops"><i class="fas fa-cloud-upload-alt"></i></div>
+            <h4>Server &amp; Deployment</h4>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-server text-green"></i> Apache / cPanel</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-cloud text-blue"></i> Shared Hosting / VPS</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fab fa-git-alt text-orange"></i> Git &amp; GitHub</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item-bar">
+              <div class="skill-label-row">
+                <span><i class="fas fa-shield-alt text-red"></i> Domain &amp; SSL</span>
+                <span>78%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     SOFT SKILLS
+========================================== -->
+<section class="section-soft-skills section-padding">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="section-tag">People Skills</span>
+      <h2 class="section-title">Soft Skills</h2>
+      <div class="section-divider mx-auto"></div>
+      <p class="section-sub mx-auto mt-3">Beyond technical expertise — the interpersonal and cognitive skills that make collaboration effective.</p>
+    </div>
+
+    <div class="row g-4 mt-3">
+      <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+        <div class="soft-skill-card">
+          <div class="ss-icon"><i class="fas fa-bug"></i></div>
+          <span class="ss-name">Expert Debugging</span>
+          <span class="ss-desc">Systematic approach to identifying and resolving complex issues quickly.</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="50">
+        <div class="soft-skill-card">
+          <div class="ss-icon"><i class="fas fa-users"></i></div>
+          <span class="ss-name">Team Collaboration</span>
+          <span class="ss-desc">Effective communication and cooperative working within cross-functional teams.</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="soft-skill-card">
+          <div class="ss-icon"><i class="fas fa-brain"></i></div>
+          <span class="ss-name">Analytical Thinking</span>
+          <span class="ss-desc">Breaking down complex problems into manageable, logical solutions.</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="150">
+        <div class="soft-skill-card">
+          <div class="ss-icon"><i class="fas fa-clock"></i></div>
+          <span class="ss-name">Time Management</span>
+          <span class="ss-desc">Prioritizing tasks effectively to meet deadlines without compromising quality.</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+        <div class="soft-skill-card">
+          <div class="ss-icon"><i class="fas fa-database"></i></div>
+          <span class="ss-name">Database Design</span>
+          <span class="ss-desc">Architecting efficient, normalized data structures for scalable applications.</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="50">
+        <div class="soft-skill-card">
+          <div class="ss-icon"><i class="fas fa-bolt"></i></div>
+          <span class="ss-name">Quick Learning</span>
+          <span class="ss-desc">Rapidly adapting to new technologies, frameworks, and environments.</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="soft-skill-card">
+          <div class="ss-icon"><i class="fas fa-comments"></i></div>
+          <span class="ss-name">Communication</span>
+          <span class="ss-desc">Clear and concise technical and non-technical communication with stakeholders.</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="150">
+        <div class="soft-skill-card">
+          <div class="ss-icon"><i class="fas fa-project-diagram"></i></div>
+          <span class="ss-name">Project Planning</span>
+          <span class="ss-desc">Structuring development workflows and milestones for efficient delivery.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     PERSONAL INTERESTS
+========================================== -->
+<section class="section-interests section-padding">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="section-tag">Beyond Code</span>
+      <h2 class="section-title">Personal Interests</h2>
+      <div class="section-divider mx-auto"></div>
+      <p class="section-sub mx-auto mt-3">What drives me outside of professional work and keeps my passion for technology alive.</p>
+    </div>
+
+    <div class="row g-4 mt-3 justify-content-center">
+      <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+        <div class="interest-card">
+          <div class="interest-icon i1"><i class="fas fa-rss"></i></div>
+          <h5 class="interest-title">Reading Tech Blogs</h5>
+          <p class="interest-desc">Staying current with the latest trends, tutorials, and thought leadership articles in web development and software engineering.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="interest-card">
+          <div class="interest-icon i2"><i class="fab fa-github"></i></div>
+          <h5 class="interest-title">Open-Source Contribution</h5>
+          <p class="interest-desc">Exploring open-source repositories, contributing to community projects, and sharing knowledge through GitHub.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="interest-card">
+          <div class="interest-icon i3"><i class="fas fa-puzzle-piece"></i></div>
+          <h5 class="interest-title">Problem Solving</h5>
+          <p class="interest-desc">Challenging myself with algorithmic puzzles, coding challenges, and logic problems to sharpen my analytical skills.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="interest-card">
+          <div class="interest-icon i4"><i class="fas fa-graduation-cap"></i></div>
+          <h5 class="interest-title">Learning New Frameworks</h5>
+          <p class="interest-desc">Continuously expanding my skill set by exploring emerging frameworks, tools, and architectural patterns in modern development.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     LANGUAGES
+========================================== -->
+<section class="section-languages section-padding">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="section-tag">Communication</span>
+      <h2 class="section-title">Languages</h2>
+      <div class="section-divider mx-auto"></div>
+      <p class="section-sub mx-auto mt-3">Languages I communicate in professionally and personally.</p>
+    </div>
+
+    <div class="row g-4 mt-3 justify-content-center">
+      <!-- Bengali -->
+      <div class="col-md-5 col-lg-4" data-aos="fade-right" data-aos-delay="0">
+        <div class="lang-card">
+          <span class="lang-flag">🇧🇩</span>
+          <h4 class="lang-name">Bengali</h4>
+          <span class="lang-level">Native</span>
+          <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.8rem;">My mother tongue — full professional and personal fluency.</p>
+          <div class="lang-dots">
+            <div class="lang-dot filled"></div>
+            <div class="lang-dot filled"></div>
+            <div class="lang-dot filled"></div>
+            <div class="lang-dot filled"></div>
+            <div class="lang-dot filled"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- English -->
+      <div class="col-md-5 col-lg-4" data-aos="fade-left" data-aos-delay="100">
+        <div class="lang-card">
+          <span class="lang-flag">🇬🇧</span>
+          <h4 class="lang-name">English</h4>
+          <span class="lang-level">Professional Working</span>
+          <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.8rem;">Proficient in reading, writing, and professional communication.</p>
+          <div class="lang-dots">
+            <div class="lang-dot filled"></div>
+            <div class="lang-dot filled"></div>
+            <div class="lang-dot filled"></div>
+            <div class="lang-dot filled"></div>
+            <div class="lang-dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Brand -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <i class="fas fa-code"></i> Shafiqul<span>.dev</span>
+            </div>
+            <p class="footer-about">BASIS-certified Full-Stack Web Developer specializing in PHP/Laravel. Passionate about clean code, scalable architecture, and delivering impactful digital solutions.</p>
+            <div class="footer-socials">
+              <a href="https://github.com/shafiq-2000" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <div class="footer-links">
+            <h6>Quick Links</h6>
+            <ul>
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="about.html"><i class="fas fa-chevron-right"></i> About</a></li>
+              <li><a href="resume.html"><i class="fas fa-chevron-right"></i> Resume</a></li>
+              <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+              <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+              <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-links">
+            <h6>Skills</h6>
+            <ul>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> PHP &amp; Laravel</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Vue.js</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> REST API</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> MySQL</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Bootstrap 5</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-newsletter">
+            <h6>Newsletter</h6>
+            <p>Subscribe to get new blog posts and updates about web development.</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Your email..." />
+              <button type="button"><i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p>&copy; 2024 Shafiqul Islam. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p>Made with <i class="fas fa-heart text-danger"></i> by Shafiqul Islam</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backToTop" title="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ==========================================
+     SCRIPTS
+========================================== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/js/glightbox.min.js"></script>
+<script src="assets/js/main.js" defer></script>
+
+<script>
+  // =============================================
+  //  ABOUT PAGE SCRIPTS
+  // =============================================
+
+  /* ---- Page Loader ---- */
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      var loader = document.getElementById('page-loader');
+      if (loader) loader.classList.add('loaded');
+    }, 800);
+  });
+
+  /* ---- AOS Init ---- */
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 60
+  });
+
+  /* ---- Navbar Scroll ---- */
+  var nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 60) {
+      nav.classList.add('scrolled');
+    } else {
+      nav.classList.remove('scrolled');
+    }
+  });
+
+  /* ---- Back to Top ---- */
+  var btt = document.getElementById('backToTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 400) {
+      btt.classList.add('visible');
+    } else {
+      btt.classList.remove('visible');
+    }
+  });
+  btt.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---- Skill Bar Animation (IntersectionObserver) ---- */
+  var skillBars = document.querySelectorAll('.skill-fill');
+  var skillObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        var bar = entry.target;
+        var width = bar.getAttribute('data-width');
+        bar.style.width = width + '%';
+        skillObserver.unobserve(bar);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  skillBars.forEach(function (bar) {
+    skillObserver.observe(bar);
+  });
+</script>
+
+</body>
+</html>

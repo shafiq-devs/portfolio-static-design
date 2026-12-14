@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Projects by Shafiqul Islam — Software Developer specializing in Laravel, PHP, MySQL, RESTful APIs, and SaaS Applications." />
+  <meta name="keywords" content="Shafiqul Islam Projects, Laravel Projects, Accounting SaaS, E-Commerce Website, Physiotherapy Clinic, News Portal, PHP Projects" />
+  <meta name="author" content="Shafiqul Islam" />
+
+  <title>Projects Portfolio | Shafiqul Islam — Software Developer &amp; Laravel Specialist</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- AOS Animation CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    .project-card-interactive {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: var(--ease);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .project-card-interactive:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--card-border-hover);
+    }
+    .project-badge-pill {
+      font-size: 0.72rem;
+      padding: 3px 10px;
+      border-radius: 50px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+    .filter-count {
+      opacity: 0.7;
+      font-size: 0.75rem;
+      margin-left: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== PAGE LOADER ========== -->
+  <div id="page-loader">
+    <div class="loader-logo">&lt;Shafiqul.dev /&gt;</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon"><i class="fas fa-code"></i></span>
+        <span>Shafiqul<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="hero-bg-blob blob1"></div>
+    <div class="hero-bg-blob blob2"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container">
+      <div class="page-hero-content" data-aos="fade-up">
+        <div class="page-hero-tag">
+          <i class="fas fa-layer-group"></i> Work &amp; Case Studies
+        </div>
+        <h1 class="page-hero-title">
+          Featured <span>Projects &amp; Systems</span>
+        </h1>
+        <p class="page-hero-desc">
+          A showcase of multi-company SaaS architectures, e-commerce engines, healthcare management applications, and high-traffic portals built using modern engineering practices.
+        </p>
+
+        <div class="breadcrumb-wrap">
+          <ul class="breadcrumb-custom">
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></li>
+            <li class="active">Projects</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS GALLERY & FILTER ========== -->
+  <section class="section-projects section-padding">
+    <div class="container">
+      <!-- Filter Buttons -->
+      <div class="project-filters text-center mb-5" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All Projects <span class="filter-count">(6)</span></button>
+        <button class="filter-btn" data-filter="laravel">Laravel <span class="filter-count">(4)</span></button>
+        <button class="filter-btn" data-filter="php">PHP <span class="filter-count">(2)</span></button>
+        <button class="filter-btn" data-filter="saas">SaaS &amp; Enterprise <span class="filter-count">(2)</span></button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce <span class="filter-count">(1)</span></button>
+        <button class="filter-btn" data-filter="api">REST APIs <span class="filter-count">(3)</span></button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="row g-4" id="projectsGrid">
+        <!-- Project 1: Accounting SaaS System -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="laravel saas api" data-aos="zoom-in" data-aos-delay="100">
+          <div class="project-card-interactive">
+            <div class="project-thumb pt-1">
+              <i class="fas fa-file-invoice-dollar project-thumb-icon"></i>
+              <div class="project-overlay">
+                <a href="project-details.html?id=accounting-saas" class="project-link-btn" title="View Case Study"><i class="fas fa-file-lines"></i></a>
+                <a href="https://github.com/shafiq-2000" target="_blank" class="project-link-btn" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tech-tags">
+                <span class="project-tech-tag">Laravel 12</span>
+                <span class="project-tech-tag">MySQL</span>
+                <span class="project-tech-tag">Bootstrap 5</span>
+                <span class="project-tech-tag">AJAX</span>
+                <span class="project-tech-tag">RBAC</span>
+              </div>
+              <h4 class="project-name">Accounting SaaS System</h4>
+              <p class="project-desc">
+                Engineered a multi-company accounting SaaS application with secure role-based access control, financial reporting, double-entry ledger management, and transaction tracking.
+              </p>
+              <div class="project-footer">
+                <span class="project-category-dot"><span class="category-dot-circle"></span> Multi-Tenant SaaS</span>
+                <a href="project-details.html?id=accounting-saas" class="btn-project-more">
+                  Details <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: E-Commerce Website -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="laravel ecommerce api" data-aos="zoom-in" data-aos-delay="150">
+          <div class="project-card-interactive">
+            <div class="project-thumb pt-2">
+              <i class="fas fa-cart-shopping project-thumb-icon"></i>
+              <div class="project-overlay">
+                <a href="project-details.html?id=ecommerce-platform" class="project-link-btn" title="View Case Study"><i class="fas fa-file-lines"></i></a>
+                <a href="https://github.com/shafiq-2000" target="_blank" class="project-link-btn" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tech-tags">
+                <span class="project-tech-tag">Laravel</span>
+                <span class="project-tech-tag">MySQL</span>
+                <span class="project-tech-tag">Payment Gateway</span>
+                <span class="project-tech-tag">jQuery/AJAX</span>
+              </div>
+              <h4 class="project-name">Full-Featured E-Commerce Solution</h4>
+              <p class="project-desc">
+                Complete e-commerce platform featuring product &amp; category management, shopping cart, secure payment gateway integration, fraud detection, order fulfillment, and administrative dashboard.
+              </p>
+              <div class="project-footer">
+                <span class="project-category-dot"><span class="category-dot-circle"></span> E-Commerce</span>
+                <a href="project-details.html?id=ecommerce-platform" class="btn-project-more">
+                  Details <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Master Physiotherapy Clinic Website -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="laravel" data-aos="zoom-in" data-aos-delay="200">
+          <div class="project-card-interactive">
+            <div class="project-thumb pt-3">
+              <i class="fas fa-hospital-user project-thumb-icon"></i>
+              <div class="project-overlay">
+                <a href="project-details.html?id=clinic-healthcare" class="project-link-btn" title="View Case Study"><i class="fas fa-file-lines"></i></a>
+                <a href="https://github.com/shafiq-2000" target="_blank" class="project-link-btn" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tech-tags">
+                <span class="project-tech-tag">Laravel</span>
+                <span class="project-tech-tag">PHP</span>
+                <span class="project-tech-tag">MySQL</span>
+                <span class="project-tech-tag">Bootstrap 5</span>
+                <span class="project-tech-tag">SEO</span>
+              </div>
+              <h4 class="project-name">Master Physiotherapy Clinic Website</h4>
+              <p class="project-desc">
+                Designed and developed a responsive healthcare website with patient appointment booking, doctor schedules, service showcases, SEO optimization, and a full-featured admin management panel.
+              </p>
+              <div class="project-footer">
+                <span class="project-category-dot"><span class="category-dot-circle"></span> Healthcare Portal</span>
+                <a href="project-details.html?id=clinic-healthcare" class="btn-project-more">
+                  Details <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: News Portal Websites -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="php" data-aos="zoom-in" data-aos-delay="250">
+          <div class="project-card-interactive">
+            <div class="project-thumb pt-4">
+              <i class="fas fa-newspaper project-thumb-icon"></i>
+              <div class="project-overlay">
+                <a href="project-details.html?id=news-portal" class="project-link-btn" title="View Case Study"><i class="fas fa-file-lines"></i></a>
+                <a href="https://github.com/shafiq-2000" target="_blank" class="project-link-btn" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tech-tags">
+                <span class="project-tech-tag">Core PHP</span>
+                <span class="project-tech-tag">MySQL</span>
+                <span class="project-tech-tag">Bootstrap 5</span>
+                <span class="project-tech-tag">jQuery/AJAX</span>
+              </div>
+              <h4 class="project-name">Dynamic News Portal Websites</h4>
+              <p class="project-desc">
+                Built dynamic and SEO-optimized news portal platforms with article publishing workflows, category management, role assignments, media handling, clean URL rewriting, and caching.
+              </p>
+              <div class="project-footer">
+                <span class="project-category-dot"><span class="category-dot-circle"></span> Publishing CMS</span>
+                <a href="project-details.html?id=news-portal" class="btn-project-more">
+                  Details <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: RESTful API Backend Service -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="laravel api saas" data-aos="zoom-in" data-aos-delay="300">
+          <div class="project-card-interactive">
+            <div class="project-thumb pt-5">
+              <i class="fas fa-network-wired project-thumb-icon"></i>
+              <div class="project-overlay">
+                <a href="project-details.html?id=rest-api-backend" class="project-link-btn" title="View Case Study"><i class="fas fa-file-lines"></i></a>
+                <a href="https://github.com/shafiq-2000" target="_blank" class="project-link-btn" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tech-tags">
+                <span class="project-tech-tag">Laravel</span>
+                <span class="project-tech-tag">RESTful API</span>
+                <span class="project-tech-tag">Sanctum/JWT</span>
+                <span class="project-tech-tag">Postman</span>
+              </div>
+              <h4 class="project-name">RESTful API Authentication &amp; Microservice</h4>
+              <p class="project-desc">
+                Architected scalable RESTful API endpoints with stateless token authentication (Sanctum/JWT), strict request validation, throttle rate limiting, and standardized JSON responses for mobile apps.
+              </p>
+              <div class="project-footer">
+                <span class="project-category-dot"><span class="category-dot-circle"></span> API Microservice</span>
+                <a href="project-details.html?id=rest-api-backend" class="btn-project-more">
+                  Details <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Institutional Management System -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="php" data-aos="zoom-in" data-aos-delay="350">
+          <div class="project-card-interactive">
+            <div class="project-thumb pt-6">
+              <i class="fas fa-school project-thumb-icon"></i>
+              <div class="project-overlay">
+                <a href="project-details.html?id=institutional-portal" class="project-link-btn" title="View Case Study"><i class="fas fa-file-lines"></i></a>
+                <a href="https://github.com/shafiq-2000" target="_blank" class="project-link-btn" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tech-tags">
+                <span class="project-tech-tag">PHP</span>
+                <span class="project-tech-tag">MySQL</span>
+                <span class="project-tech-tag">Bootstrap</span>
+                <span class="project-tech-tag">Reporting</span>
+              </div>
+              <h4 class="project-name">Institutional &amp; School Portal</h4>
+              <p class="project-desc">
+                Developed an administrative management portal featuring student and staff profiling, attendance tracking, tuition billing, fee collection ledgers, and exportable tabular reports.
+              </p>
+              <div class="project-footer">
+                <span class="project-category-dot"><span class="category-dot-circle"></span> Management System</span>
+                <a href="project-details.html?id=institutional-portal" class="btn-project-more">
+                  Details <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GitHub Repositories Banner -->
+      <div class="mt-5 text-center" data-aos="fade-up">
+        <div class="p-4 p-md-5 rounded-4 card-3d">
+          <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+            <i class="fab fa-github fs-1 text-heading"></i>
+            <h4 class="text-heading fw-bold mb-0">Explore More On GitHub</h4>
+          </div>
+          <p class="text-secondary max-w-600 mx-auto mb-4">
+            Browse public repositories, backend experiments, packages, and code samples directly on my GitHub profile.
+          </p>
+          <a href="https://github.com/shafiq-2000" target="_blank" class="btn-primary-hero" rel="noopener">
+            <i class="fab fa-github me-2"></i> Visit github.com/shafiq-2000
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <div class="footer-logo-mark">
+                <i class="fas fa-code"></i>
+                <span>Shafiqul<span>.dev</span></span>
+              </div>
+              <p class="footer-desc">
+                BASIS-certified Full-Stack Web Developer with 1.5+ years of experience specializing in PHP, Laravel, RESTful APIs, and MySQL. Currently developing enterprise systems at Sarkar IT.
+              </p>
+              <div class="footer-social-row">
+                <a href="https://github.com/shafiq-2000" target="_blank" class="footer-social-link" title="GitHub" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="mailto:shafiq53471@gmail.com" class="footer-social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" class="footer-social-link" title="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://facebook.com" target="_blank" class="footer-social-link" title="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-col-title">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Me</a></li>
+              <li><a href="resume.html"><i class="fas fa-chevron-right"></i> Resume &amp; Exp</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Technical Skills</a></li>
+              <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Project Gallery</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Core Technologies</h6>
+            <ul class="footer-links">
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> PHP &amp; Laravel 12</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> RESTful API &amp; JWT/Sanctum</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> MySQL Optimization &amp; 3NF</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Vue.js &amp; Alpine.js</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Apache &amp; Server Deployment</a></li>
+              <li><a href="achievements.html"><i class="fas fa-chevron-right"></i> BASIS Certification</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Stay Connected</h6>
+            <p class="small text-muted mb-2">Subscribe to receive notifications when new development case studies and technical articles are published.</p>
+            <div class="footer-newsletter-form">
+              <input type="email" placeholder="Enter your email address..." aria-label="Email Address" />
+              <button type="button" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <p>&copy; <span id="currentYear"></span> Shafiqul Islam. All Rights Reserved.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+            <p>Designed with <i class="fas fa-heart text-danger"></i> &bull; Built with Pure HTML5, CSS3, &amp; JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JS Dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Master JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

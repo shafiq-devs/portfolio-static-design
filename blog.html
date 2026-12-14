@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Technical Articles, Tutorials & Engineering Insights by Shafiqul Islam — Software Developer." />
+  <meta name="keywords" content="Laravel Tutorials, PHP Blog, MySQL Optimization, RESTful API Design, Shafiqul Islam Blog" />
+  <meta name="author" content="Shafiqul Islam" />
+
+  <title>Engineering Blog &amp; Insights | Shafiqul Islam — Software Developer</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- AOS Animation CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    .featured-blog-box {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: var(--ease);
+      margin-bottom: 50px;
+    }
+    .featured-blog-box:hover {
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-lg);
+    }
+    .featured-blog-thumb {
+      height: 100%;
+      min-height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--grad-purple);
+      position: relative;
+    }
+    .featured-blog-thumb i {
+      font-size: 6rem;
+      color: rgba(255, 255, 255, 0.38);
+    }
+    .search-filter-box {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1.5px solid var(--bg-sky);
+      border-radius: 50px;
+      padding: 8px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .search-filter-box input {
+      background: transparent;
+      border: none;
+      color: var(--text-heading);
+      outline: none;
+      font-size: 0.9rem;
+      width: 100%;
+    }
+    .search-filter-box input::placeholder { color: #526D89; }
+  </style>
+</head>
+<body>
+
+  <!-- ========== PAGE LOADER ========== -->
+  <div id="page-loader">
+    <div class="loader-logo">&lt;Shafiqul.dev /&gt;</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon"><i class="fas fa-code"></i></span>
+        <span>Shafiqul<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="hero-bg-blob blob1"></div>
+    <div class="hero-bg-blob blob2"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container">
+      <div class="page-hero-content" data-aos="fade-up">
+        <div class="page-hero-tag">
+          <i class="fas fa-book-open"></i> Technical Publications
+        </div>
+        <h1 class="page-hero-title">
+          Engineering <span>Blog &amp; Tutorials</span>
+        </h1>
+        <p class="page-hero-desc">
+          Insights on Laravel architecture, MySQL performance tuning, API security best practices, and clean code principles.
+        </p>
+
+        <div class="breadcrumb-wrap">
+          <ul class="breadcrumb-custom">
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></li>
+            <li class="active">Blog</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG SECTION ========== -->
+  <section class="section-blog section-padding">
+    <div class="container">
+      <!-- Notice Banner -->
+      <div class="card-3d rounded-4 p-3 mb-5 text-center small text-secondary" data-aos="fade-up">
+        <i class="fas fa-circle-info text-primary me-2"></i>
+        <strong class="text-heading">Note:</strong> Articles showcase technical topic guides authored around my core expertise in Laravel, PHP, and MySQL. Selected full-text articles can be read via the reader view.
+      </div>
+
+      <!-- Featured Article Hero Card -->
+      <div class="featured-blog-box" data-aos="fade-up">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-5">
+            <div class="featured-blog-thumb">
+              <i class="fas fa-fire"></i>
+              <span class="blog-category-pill" style="top: 20px; left: 20px; right: auto;">Featured Deep Dive</span>
+            </div>
+          </div>
+          <div class="col-lg-7 p-4 p-md-5">
+            <div class="blog-meta mb-2">
+              <span><i class="fas fa-layer-group text-primary"></i> Laravel 12 Architecture</span>
+              <span><i class="fas fa-clock text-accent"></i> 8 min read</span>
+            </div>
+            <h3 class="text-heading fw-bold mb-3">
+              <a href="blog-details.html?post=laravel-api-best-practices" class="text-heading text-decoration-none hover-primary">
+                Architecting Production-Grade RESTful APIs in Modern Laravel
+              </a>
+            </h3>
+            <p class="text-secondary leading-relaxed mb-4">
+              Explore step-by-step methodologies for building robust API endpoints using Laravel API Resources, validated Form Requests, Sanctum token rotation, rate limiting, and standard JSON:API formatting.
+            </p>
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+              <div class="d-flex align-items-center gap-2">
+                <span class="project-tech-tag">REST APIs</span>
+                <span class="project-tech-tag">Sanctum</span>
+                <span class="project-tech-tag">Architecture</span>
+              </div>
+              <a href="blog-details.html?post=laravel-api-best-practices" class="btn-primary-hero px-4 py-2 fs-6">
+                Read Guide <i class="fas fa-arrow-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Categories -->
+      <div class="project-filters text-center mb-5" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All Articles (6)</button>
+        <button class="filter-btn" data-filter="laravel">Laravel (3)</button>
+        <button class="filter-btn" data-filter="mysql">MySQL &amp; DB (2)</button>
+        <button class="filter-btn" data-filter="security">Security (2)</button>
+        <button class="filter-btn" data-filter="git">Architecture &amp; Tools (2)</button>
+      </div>
+
+      <!-- Articles Grid -->
+      <div class="row g-4" id="blogGrid">
+        <!-- Post 1 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="laravel" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-card">
+            <div class="blog-thumb bt-1">
+              <i class="fas fa-fire blog-thumb-icon"></i>
+              <span class="blog-category-pill">Laravel</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar-alt"></i> Architecture</span>
+                <span><i class="fas fa-clock"></i> 7 min read</span>
+              </div>
+              <h4 class="blog-title">Best Practices for Clean RESTful API Design in Laravel</h4>
+              <p class="blog-excerpt">
+                Comprehensive guide on using API resources, form requests, repository patterns, and Sanctum tokens for scalable API backends.
+              </p>
+              <a href="blog-details.html?post=laravel-api-best-practices" class="blog-read-more">
+                Read Article <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="mysql" data-aos="fade-up" data-aos-delay="150">
+          <div class="blog-card">
+            <div class="blog-thumb bt-2">
+              <i class="fas fa-database blog-thumb-icon"></i>
+              <span class="blog-category-pill">MySQL</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar-alt"></i> Database</span>
+                <span><i class="fas fa-clock"></i> 9 min read</span>
+              </div>
+              <h4 class="blog-title">Optimizing MySQL Queries for High-Traffic Applications</h4>
+              <p class="blog-excerpt">
+                Hands-on techniques for indexing strategies, eliminating N+1 query bottlenecks in Eloquent, and analyzing EXPLAIN plans.
+              </p>
+              <a href="blog-details.html?post=mysql-optimization" class="blog-read-more">
+                Read Article <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="laravel" data-aos="fade-up" data-aos-delay="200">
+          <div class="blog-card">
+            <div class="blog-thumb bt-3">
+              <i class="fab fa-vuejs blog-thumb-icon"></i>
+              <span class="blog-category-pill">Vue.js &amp; SPA</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar-alt"></i> Full-Stack</span>
+                <span><i class="fas fa-clock"></i> 6 min read</span>
+              </div>
+              <h4 class="blog-title">Building Single Page Applications with Laravel &amp; Vue</h4>
+              <p class="blog-excerpt">
+                Integrating reactive Vue components with Laravel API backends, handling CSRF tokens, Axios interceptors, and state management.
+              </p>
+              <a href="blog-details.html?post=laravel-vue-spa" class="blog-read-more">
+                Read Article <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 4 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="security" data-aos="fade-up" data-aos-delay="250">
+          <div class="blog-card">
+            <div class="blog-thumb bt-4">
+              <i class="fas fa-shield-halved blog-thumb-icon"></i>
+              <span class="blog-category-pill">Security</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar-alt"></i> Web Security</span>
+                <span><i class="fas fa-clock"></i> 5 min read</span>
+              </div>
+              <h4 class="blog-title">Securing Web Applications Against Common Vulnerabilities</h4>
+              <p class="blog-excerpt">
+                Practical countermeasures against SQL Injection, XSS, and CSRF attacks in PHP applications with Spatie permissions and middleware.
+              </p>
+              <a href="blog-details.html?post=web-security-php" class="blog-read-more">
+                Read Article <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 5 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="git" data-aos="fade-up" data-aos-delay="300">
+          <div class="blog-card">
+            <div class="blog-thumb bt-5">
+              <i class="fab fa-git-alt blog-thumb-icon"></i>
+              <span class="blog-category-pill">Git &amp; Workflow</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar-alt"></i> DevOps</span>
+                <span><i class="fas fa-clock"></i> 4 min read</span>
+              </div>
+              <h4 class="blog-title">Git Branching Strategies for Agile Development Teams</h4>
+              <p class="blog-excerpt">
+                Best practices for feature branching, trunk-based workflows, pull request reviews, and avoiding merge conflicts in team settings.
+              </p>
+              <a href="blog-details.html?post=git-workflows" class="blog-read-more">
+                Read Article <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 6 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="git" data-aos="fade-up" data-aos-delay="350">
+          <div class="blog-card">
+            <div class="blog-thumb bt-6">
+              <i class="fas fa-microchip blog-thumb-icon"></i>
+              <span class="blog-category-pill">Clean Code</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar-alt"></i> Architecture</span>
+                <span><i class="fas fa-clock"></i> 8 min read</span>
+              </div>
+              <h4 class="blog-title">Applying SOLID Principles to Modern PHP Applications</h4>
+              <p class="blog-excerpt">
+                Refactoring legacy PHP code into clean, testable, and loosely coupled services using dependency injection and SOLID design principles.
+              </p>
+              <a href="blog-details.html?post=solid-principles-php" class="blog-read-more">
+                Read Article <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Newsletter Banner -->
+      <div class="mt-5 text-center" data-aos="fade-up">
+        <div class="p-4 p-md-5 rounded-4 card-3d">
+          <div class="d-flex align-items-center justify-content-center gap-3 mb-2">
+            <i class="fas fa-paper-plane fs-2 text-primary"></i>
+            <h4 class="text-heading fw-bold mb-0">Subscribe For New Articles</h4>
+          </div>
+          <p class="text-secondary max-w-600 mx-auto mb-4">
+            Receive notifications directly in your inbox whenever new technical case studies or backend tutorials are published. No spam.
+          </p>
+          <div class="max-w-500 mx-auto">
+            <div class="footer-newsletter-form">
+              <input type="email" placeholder="Your work email..." aria-label="Work Email" />
+              <button type="button" class="newsletter-btn" aria-label="Subscribe">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <div class="footer-logo-mark">
+                <i class="fas fa-code"></i>
+                <span>Shafiqul<span>.dev</span></span>
+              </div>
+              <p class="footer-desc">
+                BASIS-certified Full-Stack Web Developer with 1.5+ years of experience specializing in PHP, Laravel, RESTful APIs, and MySQL. Currently developing enterprise systems at Sarkar IT.
+              </p>
+              <div class="footer-social-row">
+                <a href="https://github.com/shafiq-2000" target="_blank" class="footer-social-link" title="GitHub" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="mailto:shafiq53471@gmail.com" class="footer-social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" class="footer-social-link" title="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://facebook.com" target="_blank" class="footer-social-link" title="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-col-title">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Me</a></li>
+              <li><a href="resume.html"><i class="fas fa-chevron-right"></i> Resume &amp; Exp</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Technical Skills</a></li>
+              <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Project Gallery</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Core Technologies</h6>
+            <ul class="footer-links">
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> PHP &amp; Laravel 12</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> RESTful API &amp; JWT/Sanctum</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> MySQL Optimization &amp; 3NF</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Vue.js &amp; Alpine.js</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Apache &amp; Server Deployment</a></li>
+              <li><a href="achievements.html"><i class="fas fa-chevron-right"></i> BASIS Certification</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Stay Connected</h6>
+            <p class="small text-muted mb-2">Subscribe to receive notifications when new development case studies and technical articles are published.</p>
+            <div class="footer-newsletter-form">
+              <input type="email" placeholder="Enter your email address..." aria-label="Email Address" />
+              <button type="button" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <p>&copy; <span id="currentYear"></span> Shafiqul Islam. All Rights Reserved.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+            <p>Designed with <i class="fas fa-heart text-danger"></i> &bull; Built with Pure HTML5, CSS3, &amp; JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JS Dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Master JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Project Case Study — Technical architecture, database design, and implementation details by Shafiqul Islam." />
+  <meta name="keywords" content="Shafiqul Islam Project Details, Laravel Architecture, SaaS Case Study, Database Schema, REST API" />
+  <meta name="author" content="Shafiqul Islam" />
+
+  <title>Project Case Study | Shafiqul Islam — Software Developer &amp; Laravel Specialist</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- AOS Animation CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    .project-hero-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 35px;
+      margin-bottom: 30px;
+    }
+    .detail-spec-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .detail-spec-icon {
+      width: 42px;
+      height: 42px;
+      background: var(--grad-purple);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .feature-check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 15px;
+    }
+    .feature-check-item i {
+      color: var(--accent);
+      font-size: 1.1rem;
+      margin-top: 4px;
+      flex-shrink: 0;
+    }
+    .code-preview-card {
+      background: linear-gradient(155deg, #F0F9FF 0%, #E0F2FE 100%);
+      border: 1px solid var(--bg-sky);
+      border-radius: 14px;
+      padding: 24px;
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      color: var(--text-heading);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+    .code-preview-card .text-warning { color: #B45309 !important; }
+    .code-preview-card .text-danger  { color: #BE123C !important; }
+    .code-preview-card .text-cyan    { color: #0369A1 !important; }
+    .code-preview-card .text-indigo  { color: #0F52BA !important; }
+  </style>
+</head>
+<body>
+
+  <!-- ========== PAGE LOADER ========== -->
+  <div id="page-loader">
+    <div class="loader-logo">&lt;Shafiqul.dev /&gt;</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon"><i class="fas fa-code"></i></span>
+        <span>Shafiqul<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="hero-bg-blob blob1"></div>
+    <div class="hero-bg-blob blob2"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container">
+      <div class="page-hero-content" data-aos="fade-up">
+        <div class="page-hero-tag">
+          <i class="fas fa-file-code"></i> Deep-Dive Technical Case Study
+        </div>
+        <h1 class="page-hero-title" id="projectTitle">
+          Accounting <span>SaaS System</span>
+        </h1>
+        <p class="page-hero-desc" id="projectTagline">
+          Multi-company financial management, double-entry ledger bookkeeping, and role-based permissions engineered with Laravel 12 &amp; MySQL.
+        </p>
+
+        <div class="breadcrumb-wrap">
+          <ul class="breadcrumb-custom">
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></li>
+            <li class="active" id="breadcrumbProject">Case Study</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECT CONTENT SECTION ========== -->
+  <section class="section-projects section-padding">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Main Case Study Content (Left 8 cols) -->
+        <div class="col-lg-8" data-aos="fade-right">
+          <!-- Overview Card -->
+          <div class="project-hero-card">
+            <h3 class="text-heading fw-bold mb-3"><i class="fas fa-circle-info text-primary me-2"></i> Executive Overview</h3>
+            <p class="text-secondary leading-relaxed mb-4" id="projectOverview">
+              The <strong>Accounting SaaS System</strong> was engineered to solve complex bookkeeping, financial balance tracking, and role segregation for multi-branch and multi-company businesses. Built on <strong>Laravel 12</strong> and a strictly normalized <strong>MySQL</strong> database, it provides robust transactional integrity where every debit is paired with a corresponding credit.
+            </p>
+
+            <h4 class="text-heading fw-bold mb-3 mt-4"><i class="fas fa-list-check text-accent me-2"></i> Key Features Engineered</h4>
+            <div class="row g-3" id="projectFeatures">
+              <div class="col-md-6">
+                <div class="feature-check-item">
+                  <i class="fas fa-circle-check"></i>
+                  <div>
+                    <strong class="text-heading">Role-Based Access Control</strong>
+                    <p class="text-muted small mb-0">Fine-grained permissions for Super Admins, Accountants, Auditors, and Branch Managers.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="feature-check-item">
+                  <i class="fas fa-circle-check"></i>
+                  <div>
+                    <strong class="text-heading">Double-Entry Ledger</strong>
+                    <p class="text-muted small mb-0">Automated ledger posting ensuring trial balances and balance sheets remain 100% mathematically balanced.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="feature-check-item">
+                  <i class="fas fa-circle-check"></i>
+                  <div>
+                    <strong class="text-heading">Multi-Tenant / Multi-Company</strong>
+                    <p class="text-muted small mb-0">Isolated financial records per registered enterprise with consolidated executive summaries.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="feature-check-item">
+                  <i class="fas fa-circle-check"></i>
+                  <div>
+                    <strong class="text-heading">Automated Tax &amp; Reporting</strong>
+                    <p class="text-muted small mb-0">Instant generation of Profit &amp; Loss statements, cash flow reports, and balance sheets in PDF/Excel.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technical Architecture Card -->
+          <div class="project-hero-card">
+            <h3 class="text-heading fw-bold mb-3"><i class="fas fa-cubes text-primary me-2"></i> Database &amp; Architecture Design</h3>
+            <p class="text-secondary leading-relaxed mb-3">
+              To guarantee zero transactional discrepancies, database transactions were wrapped in atomic blocks with row-level locking where concurrent ledger entries could occur.
+            </p>
+
+            <div class="code-preview-card mb-4">
+              <span class="text-muted">// Example: Database Transaction Block in Laravel</span><br />
+              <span class="text-indigo">DB</span>::<span class="text-warning">transaction</span>(<span class="text-cyan">function</span> () <span class="text-warning">use</span> (<span class="text-danger">$request</span>, <span class="text-danger">$ledgerService</span>) {<br />
+              &nbsp;&nbsp;<span class="text-muted">// 1. Lock master journal entry</span><br />
+              &nbsp;&nbsp;<span class="text-danger">$journal</span> = <span class="text-indigo">JournalEntry</span>::<span class="text-warning">create</span>(<span class="text-danger">$request</span>-&gt;<span class="text-warning">validated</span>());<br />
+              &nbsp;&nbsp;<span class="text-muted">// 2. Post debit and credit balanced rows</span><br />
+              &nbsp;&nbsp;<span class="text-danger">$ledgerService</span>-&gt;<span class="text-warning">recordEntries</span>(<span class="text-danger">$journal</span>, <span class="text-danger">$request</span>-&gt;entries);<br />
+              &nbsp;&nbsp;<span class="text-muted">// 3. Update account balance summaries atomically</span><br />
+              &nbsp;&nbsp;<span class="text-danger">$ledgerService</span>-&gt;<span class="text-warning">recalculateBalances</span>();<br />
+              });
+            </div>
+
+            <h5 class="text-heading fw-bold mb-2">Key Engineering Challenges Overcome</h5>
+            <ul class="text-secondary small leading-relaxed mb-0">
+              <li class="mb-2"><strong>Performance at Scale:</strong> Composite indexes on <code>(company_id, account_id, created_at)</code> reduced ledger query latency by 72% across 100,000+ entries.</li>
+              <li class="mb-2"><strong>Audit Trail:</strong> Implemented model observers tracking every update, soft delete, and reversal with user timestamps and IP signatures.</li>
+              <li><strong>Zero Discrepancy Reconciliation:</strong> Designed automated integrity checks executing at daily close-of-business via Laravel scheduled tasks.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sidebar Specifications (Right 4 cols) -->
+        <div class="col-lg-4" data-aos="fade-left">
+          <!-- Quick Project Metadata -->
+          <div class="project-hero-card">
+            <h4 class="text-heading fw-bold mb-4">Project Metadata</h4>
+
+            <div class="detail-spec-item">
+              <div class="detail-spec-icon"><i class="fas fa-user-tie"></i></div>
+              <div>
+                <span class="small text-muted d-block">Role</span>
+                <strong class="text-heading" id="specRole">Lead Backend Developer</strong>
+              </div>
+            </div>
+
+            <div class="detail-spec-item">
+              <div class="detail-spec-icon" style="background: var(--grad-blue);"><i class="fas fa-layer-group"></i></div>
+              <div>
+                <span class="small text-muted d-block">Category</span>
+                <strong class="text-heading" id="specCategory">Enterprise Accounting SaaS</strong>
+              </div>
+            </div>
+
+            <div class="detail-spec-item">
+              <div class="detail-spec-icon" style="background: var(--grad-green);"><i class="fas fa-code-branch"></i></div>
+              <div>
+                <span class="small text-muted d-block">Backend Engine</span>
+                <strong class="text-heading" id="specBackend">Laravel 12 / PHP 8.2</strong>
+              </div>
+            </div>
+
+            <div class="detail-spec-item">
+              <div class="detail-spec-icon" style="background: var(--grad-orange);"><i class="fas fa-database"></i></div>
+              <div>
+                <span class="small text-muted d-block">Database</span>
+                <strong class="text-heading" id="specDatabase">MySQL (3NF Normalized)</strong>
+              </div>
+            </div>
+
+            <div class="detail-spec-item">
+              <div class="detail-spec-icon" style="background: var(--grad-pink);"><i class="fas fa-desktop"></i></div>
+              <div>
+                <span class="small text-muted d-block">Frontend Stack</span>
+                <strong class="text-heading" id="specFrontend">Bootstrap 5, AJAX, jQuery</strong>
+              </div>
+            </div>
+
+            <hr class="border-secondary opacity-25 my-4" />
+
+            <h5 class="text-heading fw-bold mb-3">Technologies Applied</h5>
+            <div class="d-flex flex-wrap gap-2 mb-4" id="specTechBadges">
+              <span class="project-tech-tag">Laravel 12</span>
+              <span class="project-tech-tag">PHP</span>
+              <span class="project-tech-tag">MySQL</span>
+              <span class="project-tech-tag">Bootstrap 5</span>
+              <span class="project-tech-tag">jQuery</span>
+              <span class="project-tech-tag">AJAX</span>
+              <span class="project-tech-tag">HTML5 / CSS3</span>
+            </div>
+
+            <div class="d-grid gap-2">
+              <a href="https://github.com/shafiq-2000" target="_blank" class="btn-primary-hero w-100 justify-content-center" rel="noopener">
+                <i class="fab fa-github me-2"></i> View On GitHub
+              </a>
+              <a href="contact.html" class="btn-outline-hero w-100 justify-content-center">
+                <i class="fas fa-comments me-2"></i> Inquire About Architecture
+              </a>
+            </div>
+          </div>
+
+          <!-- Other Projects Mini Card -->
+          <div class="project-hero-card">
+            <h5 class="text-heading fw-bold mb-3">Other Real Projects</h5>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-3 pb-3 border-bottom border-secondary border-opacity-10">
+                <a href="project-details.html?id=ecommerce-platform" class="text-heading text-decoration-none fw-semibold d-block">
+                  <i class="fas fa-chevron-right text-primary me-2"></i> E-Commerce Platform
+                </a>
+                <span class="text-muted small">Cart, Gateways, Order Processing</span>
+              </li>
+              <li class="mb-3 pb-3 border-bottom border-secondary border-opacity-10">
+                <a href="project-details.html?id=clinic-healthcare" class="text-heading text-decoration-none fw-semibold d-block">
+                  <i class="fas fa-chevron-right text-primary me-2"></i> Physiotherapy Clinic
+                </a>
+                <span class="text-muted small">Appointments, Doctors &amp; Admin</span>
+              </li>
+              <li>
+                <a href="project-details.html?id=news-portal" class="text-heading text-decoration-none fw-semibold d-block">
+                  <i class="fas fa-chevron-right text-primary me-2"></i> Dynamic News Portal
+                </a>
+                <span class="text-muted small">Publishing, Roles &amp; Clean URLs</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <div class="footer-logo-mark">
+                <i class="fas fa-code"></i>
+                <span>Shafiqul<span>.dev</span></span>
+              </div>
+              <p class="footer-desc">
+                BASIS-certified Full-Stack Web Developer with 1.5+ years of experience specializing in PHP, Laravel, RESTful APIs, and MySQL. Currently developing enterprise systems at Sarkar IT.
+              </p>
+              <div class="footer-social-row">
+                <a href="https://github.com/shafiq-2000" target="_blank" class="footer-social-link" title="GitHub" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="mailto:shafiq53471@gmail.com" class="footer-social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" class="footer-social-link" title="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://facebook.com" target="_blank" class="footer-social-link" title="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-col-title">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Me</a></li>
+              <li><a href="resume.html"><i class="fas fa-chevron-right"></i> Resume &amp; Exp</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Technical Skills</a></li>
+              <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Project Gallery</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Core Technologies</h6>
+            <ul class="footer-links">
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> PHP &amp; Laravel 12</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> RESTful API &amp; JWT/Sanctum</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> MySQL Optimization &amp; 3NF</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Vue.js &amp; Alpine.js</a></li>
+              <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Apache &amp; Server Deployment</a></li>
+              <li><a href="achievements.html"><i class="fas fa-chevron-right"></i> BASIS Certification</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-col-title">Stay Connected</h6>
+            <p class="small text-muted mb-2">Subscribe to receive notifications when new development case studies and technical articles are published.</p>
+            <div class="footer-newsletter-form">
+              <input type="email" placeholder="Enter your email address..." aria-label="Email Address" />
+              <button type="button" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <p>&copy; <span id="currentYear"></span> Shafiqul Islam. All Rights Reserved.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+            <p>Designed with <i class="fas fa-heart text-danger"></i> &bull; Built with Pure HTML5, CSS3, &amp; JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JS Dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Master JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Dynamic Project Resolver from URL Parameter -->
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Pure frontend dynamic case study resolver
+    (function () {
+      const projects = {
+        'accounting-saas': {
+          title: 'Accounting <span>SaaS System</span>',
+          tagline: 'Multi-company financial management, double-entry ledger bookkeeping, and role-based permissions engineered with Laravel 12 & MySQL.',
+          role: 'Lead Backend Developer',
+          category: 'Enterprise SaaS',
+          backend: 'Laravel 12 / PHP 8.2',
+          database: 'MySQL (3NF Normalized)',
+          frontend: 'Bootstrap 5, AJAX, jQuery',
+          overview: 'Engineered a multi-company accounting SaaS application with secure role-based access control, financial reporting, ledger management, and transaction tracking. Designed and implemented business logic using Laravel 12, PHP, MySQL, Bootstrap 5, JavaScript, jQuery, AJAX, HTML5, and CSS3.',
+          badges: ['Laravel 12', 'PHP', 'MySQL', 'Bootstrap 5', 'AJAX', 'RBAC', 'Double-Entry']
+        },
+        'ecommerce-platform': {
+          title: 'Full-Featured <span>E-Commerce Solution</span>',
+          tagline: 'End-to-end shopping experience featuring secure payment gateways, cart management, fraud mitigation, and administrative controls.',
+          role: 'Full-Stack Developer',
+          category: 'Digital Commerce',
+          backend: 'Laravel / PHP',
+          database: 'MySQL (Optimized Indexing)',
+          frontend: 'Bootstrap 5, jQuery, AJAX, HTML5, CSS3',
+          overview: 'Developed a complete e-commerce solution featuring product and category management, shopping cart, secure payment gateway integration, fraud detection mechanisms, order processing, user authentication, and an administrative dashboard.',
+          badges: ['Laravel', 'Payment Gateway', 'MySQL', 'Shopping Cart', 'Fraud Detection', 'Bootstrap 5']
+        },
+        'clinic-healthcare': {
+          title: 'Master Physiotherapy <span>Clinic Website</span>',
+          tagline: 'Responsive healthcare platform featuring patient appointment requests, medical service directories, and administrative management.',
+          role: 'Full-Stack Developer',
+          category: 'Healthcare & Clinical Management',
+          backend: 'Laravel / PHP',
+          database: 'MySQL',
+          frontend: 'Bootstrap 5, JavaScript, HTML5, CSS3',
+          overview: 'Designed and developed a responsive healthcare website with appointment requests, service management, SEO optimization, and an admin panel using Laravel, PHP, MySQL, Bootstrap 5, JavaScript, HTML5, CSS3.',
+          badges: ['Laravel', 'Healthcare', 'Appointment Booking', 'MySQL', 'SEO Optimization']
+        },
+        'news-portal': {
+          title: 'Dynamic <span>News Portal Websites</span>',
+          tagline: 'High-concurrency editorial publishing systems with clean URL structures, media asset workflows, and SEO optimization.',
+          role: 'Web Developer',
+          category: 'Media & Publishing CMS',
+          backend: 'Core PHP',
+          database: 'MySQL',
+          frontend: 'Bootstrap, JavaScript, jQuery, AJAX, HTML5, CSS3',
+          overview: 'Built dynamic and SEO-optimized news portal platforms featuring article publishing, category management, user roles, media handling, and responsive layouts. Implemented efficient content management and clean URL structures using Core PHP, MySQL, HTML5, CSS3, Bootstrap, JavaScript, jQuery, and AJAX.',
+          badges: ['Core PHP', 'MySQL', 'Clean URLs', 'SEO', 'Editorial Workflow', 'AJAX']
+        },
+        'rest-api-backend': {
+          title: 'RESTful API <span>Authentication &amp; Microservice</span>',
+          tagline: 'High-throughput stateless API endpoints with Sanctum & JWT token authentication, validation, and JSON schemas.',
+          role: 'Backend API Architect',
+          category: 'API Microservice',
+          backend: 'Laravel / PHP',
+          database: 'MySQL',
+          frontend: 'Postman, Swagger/OpenAPI Ready',
+          overview: 'Designed and implemented high-throughput RESTful API endpoints for web and mobile clients, featuring Sanctum and JWT authentication, rate limiting, granular permission checks, and normalized relational storage.',
+          badges: ['RESTful API', 'Sanctum', 'JWT', 'Laravel', 'API Security', 'JSON']
+        },
+        'institutional-portal': {
+          title: 'School &amp; <span>Institutional Portal</span>',
+          tagline: 'Administrative management system for student/staff profiling, fee billing ledgers, and tabular performance reports.',
+          role: 'Web Developer',
+          category: 'Educational Management',
+          backend: 'Core PHP / Laravel',
+          database: 'MySQL',
+          frontend: 'Bootstrap 5, jQuery, AJAX',
+          overview: 'Developed an administrative management portal featuring student and staff profiling, attendance tracking, tuition billing, fee collection ledgers, and exportable tabular reports.',
+          badges: ['PHP', 'MySQL', 'Fee Ledger', 'Attendance System', 'Reporting']
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const projectId = params.get('id');
+
+      if (projectId && projects[projectId]) {
+        const p = projects[projectId];
+        document.getElementById('projectTitle').innerHTML = p.title;
+        document.getElementById('projectTagline').textContent = p.tagline;
+        document.getElementById('projectOverview').textContent = p.overview;
+        document.getElementById('specRole').textContent = p.role;
+        document.getElementById('specCategory').textContent = p.category;
+        document.getElementById('specBackend').textContent = p.backend;
+        document.getElementById('specDatabase').textContent = p.database;
+        document.getElementById('specFrontend').textContent = p.frontend;
+        document.getElementById('breadcrumbProject').textContent = p.category;
+
+        const badgeContainer = document.getElementById('specTechBadges');
+        badgeContainer.innerHTML = '';
+        p.badges.forEach(function (b) {
+          const sp = document.createElement('span');
+          sp.className = 'project-tech-tag';
+          sp.textContent = b;
+          badgeContainer.appendChild(sp);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
