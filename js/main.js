@@ -476,3 +476,68 @@ toastStyle.textContent = `
   }
 `;
 document.head.appendChild(toastStyle);
+
+/* ===================================================
+   MOBILE APP BOTTOM DOCK & OUTSIDE-TAP MENU DISMISS
+=================================================== */
+(function initMobileAppExperience() {
+  function setup() {
+    if (!document.body || document.querySelector('.mobile-app-dock')) return;
+
+    const path = window.location.pathname;
+    const currentPage = path.split('/').pop() || 'index.html';
+
+    const tabs = [
+      { href: 'index.html',    icon: 'fa-house',       label: 'Home',     match: ['index.html', ''] },
+      { href: 'about.html',    icon: 'fa-user',        label: 'About',    match: ['about.html'] },
+      { href: 'projects.html', icon: 'fa-layer-group', label: 'Projects', match: ['projects.html', 'project-details.html'] },
+      { href: 'skills.html',   icon: 'fa-code',        label: 'Skills',   match: ['skills.html'] },
+      { href: 'contact.html',  icon: 'fa-paper-plane', label: 'Contact',  match: ['contact.html'] }
+    ];
+
+    const dock = document.createElement('nav');
+    dock.className = 'mobile-app-dock';
+    dock.setAttribute('aria-label', 'Mobile Quick Navigation');
+
+    tabs.forEach(function (tab) {
+      const a = document.createElement('a');
+      a.className = 'mobile-dock-item';
+      a.href = tab.href;
+
+      if (tab.match.indexOf(currentPage) !== -1) {
+        a.classList.add('active');
+        a.setAttribute('aria-current', 'page');
+      }
+
+      const ic = document.createElement('i');
+      ic.className = 'fas ' + tab.icon;
+      ic.setAttribute('aria-hidden', 'true');
+
+      const lbl = document.createElement('span');
+      lbl.textContent = tab.label;
+
+      a.appendChild(ic);
+      a.appendChild(lbl);
+      dock.appendChild(a);
+    });
+
+    document.body.appendChild(dock);
+
+    // Close mobile navbar sheet when tapping outside the navbar
+    document.addEventListener('click', function (e) {
+      const nav = document.getElementById('mainNav');
+      const menu = document.getElementById('navMenu');
+      if (!nav || !menu || !menu.classList.contains('show')) return;
+      if (!nav.contains(e.target) && typeof bootstrap !== 'undefined') {
+        const bs = bootstrap.Collapse.getInstance(menu);
+        if (bs) bs.hide();
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setup, { once: true });
+  } else {
+    setup();
+  }
+})();
